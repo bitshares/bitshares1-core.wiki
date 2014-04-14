@@ -14,4 +14,4 @@ BTS X:
 
 DNS:
 
-`claim_domain`
+* `claim_domain`
