@@ -1,4 +1,3 @@
-
     listrecvaddresses                                                           
     getnewaddress
     sendtoaddress address amount
