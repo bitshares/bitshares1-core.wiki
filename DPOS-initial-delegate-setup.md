@@ -3,6 +3,7 @@ This guide is for coming online as an initial delegate for the XT dry run test n
 #### Download and build the client.
 
 Ubuntu: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_UBUNTU.md
+
 OSX: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_OSX.md
 
 #### Run the client with `screen` and `gdb`
@@ -51,3 +52,4 @@ Check:
 
 Some while later (max 50 minutes), you should see your "blocks produced" go up.
 
+If you want to stay voted in, you should probably (create a new delegate)[URL] to campaign as, as a nameless initial delegate is unlikely to stay a delegate for long.
