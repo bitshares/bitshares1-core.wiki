@@ -1,0 +1,53 @@
+This guide is for coming online as an initial delegate for the XT dry run test network. It assumes you are using a UNIX-based system.
+
+#### Download and build the client.
+
+Ubuntu: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_UBUNTU.md
+OSX: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_OSX.md
+
+#### Run the client with `screen` and `gdb`
+TODO dan???
+
+
+#### Bringing your delegate online
+
+Create a wallet and import your key:
+
+    (wallet closed) >>> wallet_create mywallet
+    passphrase:
+    passphrase (verify):
+    OK
+    
+    mywallet (unlocked) >>> unlock 999999
+    passphrase:
+    OK
+
+    mywallet (unlocked) >>> wallet_import_private_key 5KdeCK6PcFuZqh9XBPBN2tYG2MsgXpYXG3vzPhLK1VA8ye6Ptwf
+    OK
+
+    mywallet (unlocked) >>> wallet_rescan_blockchain
+    ...
+    Scan complete.
+    OK
+
+Check:
+
+    mywallet (unlocked) >>> wallet_list_receive_accounts
+    NAME                     BALANCE                  KEY                                                             REGISTERED            TRUST LEVEL
+    delegate27 (delegate)    0.000000 XTS             XTS76cg4RRmhS6vQR3CFPVGsjpcZaYyogak14v56VWewQThyZ31Qh           2014-06-01T00:00:00   0
+
+    mywallet (unlocked) >>> wallet_get_account delegate27
+    ...
+    "delegate_info": {
+        "votes_for": 91564354875,
+        "votes_against": 0,
+        "blocks_produced": 0,
+        "blocks_missed": 46,
+        "pay_balance": 0,
+        "next_secret_hash": "0000000000000000000000000000000000000000",
+        "last_block_num_produced": 4294967295
+    },
+
+
+Some while later (max 50 minutes), you should see your "blocks produced" go up.
+
