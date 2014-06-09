@@ -14,6 +14,7 @@ OSX: `rm -r ~/Library/Application\ Support/BitShares\ XTS`
 
 #### Run the client with `screen` and `gdb`
 
+    sudo apt-get install gdb
     cd bitshares_toolkit/programs/client
     screen -S delegate
     gdb ./bitshares_client
