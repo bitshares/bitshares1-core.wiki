@@ -6,7 +6,7 @@
 * Cannot begin with 0-9
 
 Someone check this regex:
-    /^[a-zA-Z0-9][a-zA-Z0-9-]{1,61}[a-zA-Z0-9]/
+    /^[a-zA-Z0-9][a-zA-Z0-9-]{1,63}[a-zA-Z0-9]/
 
 
 ### Values
