@@ -7,10 +7,22 @@ Ubuntu: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_UBUNTU.
 OSX: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_OSX.md
 
 #### Run the client with `screen` and `gdb`
-TODO dan???
+
+    cd bitshares_toolkit/programs/client
+    screen -S delegate
+    gdb ./bitshares_client
+    > run
+
+After you follow the rest of the guide, detach the process with:
+
+    ctrl+a d
+
+Next time you want to re-attach, use:
+
+    screen -r delegate
 
 
-#### Bringing your delegate online
+#### Bring your delegate online
 
 Create a wallet and import your key:
 
@@ -52,4 +64,4 @@ Check:
 
 Some while later (max 50 minutes), you should see your "blocks produced" go up.
 
-If you want to stay voted in, you should probably (create a new delegate)[URL] to campaign as, as a nameless initial delegate is unlikely to stay a delegate for long.
+If you want to stay voted in, you should probably (create a new delegate)[https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates] to campaign as, as a nameless initial delegate is unlikely to stay a delegate for long.
