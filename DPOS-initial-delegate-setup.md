@@ -14,11 +14,10 @@ OSX: `rm -r ~/Library/Application\ Support/BitShares\ XTS`
 
 #### Run the client with `screen` and `gdb`
 
-OSX:
-    brew install https://raw.github.com/Homebrew/homebrew-dupes/master/gdb.rb
+Ubuntu: `sudo apt-get install gdb`
 
-Ubuntu:
-    sudo apt-get install gdb
+OSX: `brew install https://raw.github.com/Homebrew/homebrew-dupes/master/gdb.rb`
+
 
 
     cd bitshares_toolkit/programs/client
