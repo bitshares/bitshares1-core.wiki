@@ -14,10 +14,21 @@ OSX: `rm -r ~/Library/Application\ Support/BitShares\ XTS`
 
 #### Run the client with `screen` and `gdb`
 
+Ubuntu
+
+    sudo apt-get install gdb
     cd bitshares_toolkit/programs/client
     screen -S delegate
     gdb ./bitshares_client
     > run
+
+OSX:
+
+    cd bitshares_toolkit/programs/client
+    screen -S delegate
+    lldb ./bitshares_client
+    > run
+
 
 After you follow the rest of the guide, detach the process with:
 

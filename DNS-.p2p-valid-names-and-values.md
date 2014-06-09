@@ -3,9 +3,10 @@
 * Length 0 < length < 64
 * consist of a-z, 0-9, and "-"
 * Cannot begin or end with "-"
+* Cannot begin with 0-9
 
 Someone check this regex:
-    /^[a-zA-Z0-9][a-zA-Z0-9-]{1,61}[a-zA-Z0-9]/
+    /^[a-zA-Z0-9][a-zA-Z0-9-]{1,63}[a-zA-Z0-9]/
 
 
 ### Values
