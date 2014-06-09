@@ -16,16 +16,21 @@ OSX: `rm -r ~/Library/Application\ Support/BitShares\ XTS`
 
 This is just to help us debug
 
-Ubuntu: `sudo apt-get install gdb`
+Ubuntu
 
-OSX: `brew install https://raw.github.com/Homebrew/homebrew-dupes/master/gdb.rb`
-
-
-
+    sudo apt-get install gdb
     cd bitshares_toolkit/programs/client
     screen -S delegate
     gdb ./bitshares_client
     > run
+
+OSX:
+
+    cd bitshares_toolkit/programs/client
+    screen -S delegate
+    lldb ./bitshares_client
+    > run
+
 
 After you follow the rest of the guide, detach the process with:
 
