@@ -24,7 +24,7 @@ Next time you want to re-attach, use:
 
 #### Bring your delegate online
 
-Create a wallet and import your key:
+Create a wallet and import your keys:
 
     (wallet closed) >>> wallet_create mywallet
     passphrase:
@@ -37,13 +37,15 @@ Create a wallet and import your key:
 
     mywallet (unlocked) >>> wallet_import_private_key 5KdeCK6PcFuZqh9XBPBN2tYG2MsgXpYXG3vzPhLK1VA8ye6Ptwf
     OK
+    
+    (repeat for each key - some will fail as we did not include all 5 for everyone)
 
     mywallet (unlocked) >>> wallet_rescan_blockchain
     ...
     Scan complete.
     OK
 
-Check:
+Check (you should have 3-5):
 
     mywallet (unlocked) >>> wallet_list_receive_accounts
     NAME                     BALANCE                  KEY                                                             REGISTERED            TRUST LEVEL
@@ -64,4 +66,4 @@ Check:
 
 Some while later (max 50 minutes), you should see your "blocks produced" go up.
 
-If you want to stay voted in, you should probably (create a new delegate)[https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates] to campaign as, as a nameless initial delegate is unlikely to stay a delegate for long.
+If you want to stay voted in, you should probably [create a new delegate](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates) to campaign as, as a nameless initial delegate is unlikely to stay a delegate for long.
