@@ -38,14 +38,14 @@ Create a wallet and import your keys:
     mywallet (unlocked) >>> wallet_import_private_key 5KdeCK6PcFuZqh9XBPBN2tYG2MsgXpYXG3vzPhLK1VA8ye6Ptwf
     OK
     
-    (repeat for each key - some will fail as we did not include all 5 for everyone)
+(repeat for each key - some will fail as we did not include all 5 for everyone)
 
     mywallet (unlocked) >>> wallet_rescan_blockchain
     ...
     Scan complete.
     OK
 
-Check (you should have 3-5):
+Check:
 
     mywallet (unlocked) >>> wallet_list_receive_accounts
     NAME                     BALANCE                  KEY                                                             REGISTERED            TRUST LEVEL
