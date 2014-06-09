@@ -6,6 +6,10 @@ Ubuntu: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_UBUNTU.
 
 OSX: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_OSX.md
 
+#### Wipe your old data-dir
+Ubuntu: `rm -r ~/.BitShares\ XTS`
+OSX: `rm -r ~/Library/Application\ Support/BitShares\ XTS`
+
 #### Run the client with `screen` and `gdb`
 
     cd bitshares_toolkit/programs/client
