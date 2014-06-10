@@ -3,6 +3,7 @@
 `wallet_account_register <account_name> <pay_from_account>`
 
 account_name is the name you want to register yourself as, this has to be unique.
+
 pay_from_account is the account you want to pay the registration fee from.
 
 For example: 
@@ -22,8 +23,11 @@ This will update the account mauritso, registers it as a delegate and pays the f
 `wallet_account_register <account_name> <pay_from_account> <public_data> <as_delegate>`
 
 account_name is the name you want to register yourself as, this has to be unique.
+
 pay_from_account is the account you want to pay the registration fee from.
+
 public_data is the JSON data you want to put in the blockchain (put `null` for nothing)
+
 as_delegate do you want to register as a delegate? True or false.
 
 `wallet_account_register mauritso mauritso null true`
