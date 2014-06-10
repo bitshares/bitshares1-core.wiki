@@ -4,16 +4,30 @@
 
 #### Bitcoin
 
-Each public key has a private key, if you want to send funds you can do so by sending it to someones public key (his address).
+In Bitcoin, each wallet has multiple accounts, which are simply groups of public keys. Accounts are purely client-side and are for accounting purposes, most users never see the notion of an "account"
 
-* Each wallet can contain multiple addresses.
-* Each address has a private key.
+A public key can be used to generate an address.
+
+So from the user's perspective, they have a wallet with a bunch of addresses.
 
 #### Bitshares
 
-If you want to send funds to someone with Bitshares, you can do so by sending it to someones account, each account has multiple account keys which are used to generate an address to send funds to behind the scenes (stealth address). Generally only the active account key is used, but there is a history of inactive account keys in the blockchain. This allows Bitshares to come across user-friendly, as the user will never have to see a private or public key to make use of Bitshares DAC's. Account names also have the benefit of being a lot more memorable than a public key.
+A BitShares wallet can have multiple accounts.
 
-* Each wallet can contain multiple accounts.
-* Each account has multiple keys to generate (receiving) addresses  with.
-* Each account has a private key attached to it.
-* Each account key has a private key attached to it, account keys work just like stealth addresses.
+Each account has:
+   * An owner key (master keypair)
+   * A history of active keys, with one current active key (also called an "account key").
+
+Each public key is used as a "stealth address". Transactions are sent to and from accounts, which use the account to generate bitcoin-style addresses behind the scenes. These are not linkable to the account keys except by the sender and the receiver.
+
+Each account can be "registered" or "unregistered". "Registered" means that the account and its public key are stored in the blockchain for everyone to see. Registered accounts are non-transferrable and their name cannot be changed. The owner key can be used to change the active key.
+
+The client will prevent any action where the user's intent is ambiguous because of name collisions between registered and locally unregistered accounts.
+
+This design has two major benefits:
+
+* The user no longer has to deal with unwieldy addresses. Transferring funds now works much like a bank transfer, where you specify a "to" and "from" name.
+* Anonymity is greatly improved, as no addresses are ever reused and publicly posted account keys are never linked to particular transactions.
+
+
+BitShares supports standard bitcoin-style transactions pay-to-address transactions as well, but this would only be used by advanced users with very specific use cases.
