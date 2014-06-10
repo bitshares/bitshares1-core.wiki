@@ -13,33 +13,32 @@ Reveals the private key corresponding to <bitcoinaddress>
 bitcoin_encryptwallet <passphrase>                                                                    
 Encrypts the wallet with <passphrase>.
 
-bitcoin_getaccount <account_key>                                                                      
+`bitcoin_getaccount <account_key> `                                                                     
 Returns the account associated with the given address.
 
-bitcoin_getaccountaddress <account_name>                                                              
+`bitcoin_getaccountaddress <account_name>  `                                                            
 Returns a current bitshare address for receiving payments to this account. If <account_name> does not exist, it will be created along with an associated new address that will be returned.
 
-bitcoin_getaddressesbyaccount <account_name>                                                          
+`bitcoin_getaddressesbyaccount <account_name> `                                                         
 Returns the list of addresses for the given account.
 
-bitcoin_getbalance [account_name]                                                                     
+`bitcoin_getbalance [account_name]`                                                                     
 If [account] is not specified, returns the server's total available balance.
 If [account] is specified, returns the balance in the account.
 
-bitcoin_getblock <block_id>                                                                           
+`bitcoin_getblock <block_id> `                                                                          
 Returns information about the block with the given hash.
 
-bitcoin_getblockcount                                                                                 
+`bitcoin_getblockcount`                                                                                
 Returns the number of blocks in the longest block chain
 
-bitcoin_getblockhash <block_number>                                                                   
-Returns 
-hash of block in best-block-chain at index provided
+`bitcoin_getblockhash <block_number> `                                                                  
+Returns hash of block in best-block-chain at index provided
 
-bitcoin_getconnectioncount                                                                            
+`bitcoin_getconnectioncount `                                                                           
 Returns the number of fully-established connections to other nodes
 
-bitcoin_getinfo                                                                                       Returns an object containing various state info.
+`bitcoin_getinfo`                                                                                       Returns an object containing various state info.
 
 bitcoin_getnewaddress <account_name>                                                                  Returns a new bitcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account].
 
