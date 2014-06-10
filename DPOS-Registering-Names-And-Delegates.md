@@ -4,11 +4,11 @@
 
 Example: 
 
-`wallet_account_create mauritso`
+`wallet_account_create user123`
 
-This will create a local account with the name mauritso.
+This will create a local account with the name user123.
 
-From here on `account_name` will be this account, you will need to create a local account to continue.
+From here on `account_name` will be an existing local account, you will need to create a local account to continue.
 
 ## How to get an account/register your name
 
@@ -18,11 +18,13 @@ From here on `account_name` will be this account, you will need to create a loca
 
 `pay_from_account` is the account you want to pay the registration fee from.
 
+Create a local account first.
+
 Example: 
 
-`wallet_account_register mauritso mauritso`
+`wallet_account_register user123 user123`
 
-Registers the account mauritso, pays the fee from the local account name mauritso
+Registers the local account user123, pays the fee from the local account name user123
 
 ## How to register as a delegate
 
@@ -32,19 +34,21 @@ Registers the account mauritso, pays the fee from the local account name maurits
 
 Example:
 
-`wallet_account_update_registration mauritso mauritso null true`
+`wallet_account_update_registration user123 user123 null true`
 
-This will update the account mauritso, registers it as a delegate and pays the fee for the registration from the account mauritso.
+This will update the account user123, registers it as a delegate and pays the fee for the registration from the account user123.
 
 ####If you don't already have an account/registered your name:
 
 ##### `wallet_account_register <account_name> <pay_from_account> null true`
 
+Create a local account first.
+
 Example:
 
-`wallet_account_register mauritso mauritso null true`
+`wallet_account_register user123 user123 null true`
 
-This will register the name mauritso, pay the fee for the registration from the local account mauritso and it will register mauritso as a delegate
+This will register the local account user123, pay the fee for the registration from the local account user123 and it will register user123 as a delegate
 
 ## Command explanation
 
