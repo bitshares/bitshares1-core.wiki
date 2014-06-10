@@ -40,7 +40,8 @@ Returns the number of fully-established connections to other nodes
 
 `bitcoin_getinfo`                                                                                       Returns an object containing various state info.
 
-`bitcoin_getnewaddress <account_name>`                                                                  Returns a new bitcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account].
+`bitcoin_getnewaddress <account_name>`   
+Returns a new bitcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account].
 
 `bitcoin_getreceivedbyaddress <bts_address>`                                                            Returns the amount received by <bitcoinaddress> in transactions. It correctly handles the case where someone has sent to the address in multiple transactions.
 
