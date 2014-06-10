@@ -5,7 +5,7 @@
 account_name is your account name, it has to be unique. Input: Account name
 pay_from_account is the account name with which you want to pay your registration fee. Input: Account name
 public_data is information about your account. Input: JSON data
-as_delegate register as a delegate, this is expensive and should be false in most cases. Input: true/false
+as_delegate register as a delegate, this is expensive (?: 2 weeks worth of block production) and should be false in most cases. Input: true/false
 
 Examples:
 
