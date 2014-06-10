@@ -1,8 +1,20 @@
+## Create a local account
+
+#####`wallet_account_create <account_name>`
+
+Example: 
+
+`wallet_account_create mauritso`
+
+This will create a local account with the name mauritso.
+
+From here on `account_name` will be this account, you will need to create a local account to continue.
+
 ## How to get an account/register your name
 
 #####`wallet_account_register <account_name> <pay_from_account>`
 
-`account_name` is the name you want to register yourself as, this has to be unique.
+`account_name` is the name you want to register yourself as, this has to be the same as your local account name and it has to be unique.
 
 `pay_from_account` is the account you want to pay the registration fee from.
 
@@ -40,11 +52,11 @@ This will register the name mauritso, pay the fee for the registration from the 
 
 #####`wallet_account_update_registration <account_name> <pay_from_account> <public_data> <as_delegate>`
 
-Both commands take the same input, use `wallet_account_register` if you need to register your name (it has to be unique in this case) and use `wallet_account_update_registration` if your name is already registered but you want to update it.
+Both commands take the same input, use `wallet_account_register` if you need to register your name (it has to be unique and an existing local account in this case) and use `wallet_account_update_registration` if your name is already registered but you want to update it.
 
 #####`account_name`
 * input type: Account name
-* Explanation: Has to be unique when using `wallet_account_register` and you have to have the private key for it when using `wallet_account_update_registration`
+* Explanation: Has to be unique and an existing local account when using `wallet_account_register` and you have to have the private key for it when using `wallet_account_update_registration`
  
 #####`pay_from_account`
 * input type: Account name
