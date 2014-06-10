@@ -240,7 +240,7 @@ Imports a electrum wallet
 `wallet_import_keyhotee <firstname> <middlename> <lastname> <brainkey> <keyhoteeid>`                    
 Create the key from keyhotee config and import it to the wallet, creating a new account using this key
 
-w`allet_import_multibit <wallet_filename> <passphrase> <account_name>`                                  
+`wallet_import_multibit <wallet_filename> <passphrase> <account_name>`                                  
 Imports a multibit wallet
 
 `wallet_import_private_key <wif_key> [account_name] [create_new_account] [rescan] `                     
