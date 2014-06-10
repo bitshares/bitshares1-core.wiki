@@ -68,8 +68,8 @@ amounts are double-precision floating point numbers
 `bitcoin_signmessage <address> <message>`                                                               
 Sign a message with the private key of an address.
 
-`bitcoin_validatemessage <address>`                                                                    
-Return information about <address>.
+`bitcoin_validatemessage <address>`
+Return information about the address.
 
 `bitcoin_verifymessage <address> <signature> <message>`                                                 
 Verify a signed message.
