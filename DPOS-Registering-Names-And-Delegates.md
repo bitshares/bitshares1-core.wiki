@@ -52,6 +52,7 @@ Default input: `null`
 Explanation: Data stored in the blockchain attached to your account. Put `null` or nothing (only if you skip the as_delegate_argument too) here if you don't want to input anything.
 
 **`as_delegate`**
-input type: Boolean (true/false)
-Default input: `false` 
-Explanation: Do you want to register as a delegate? Put true if you want to register as a delegate (Expensive), false of nothing if you don't. 
+* input type: Boolean (true/false)
+* Default input: `false` 
+* Explanation: Do you want to register as a delegate? Put true if you want to register as a delegate (Expensive), false of nothing if you don't. 
+
