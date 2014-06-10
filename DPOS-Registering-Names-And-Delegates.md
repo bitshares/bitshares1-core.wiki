@@ -1,40 +1,40 @@
 ## How to get an account/register your name
 
-`wallet_account_register <account_name> <pay_from_account>`
+#####`wallet_account_register <account_name> <pay_from_account>`
 
-account_name is the name you want to register yourself as, this has to be unique.
+`account_name` is the name you want to register yourself as, this has to be unique.
 
-pay_from_account is the account you want to pay the registration fee from.
+`pay_from_account` is the account you want to pay the registration fee from.
 
-For example: 
+Example: 
 
 `wallet_account_register mauritso mauritso`
+
 Registers the account mauritso, pays the fee from the local account name mauritso
 
 ## How to register as a delegate
 
-### If you already have an account/registered your name:
+#### If you already have an account/registered your name:
+
+#####`wallet_account_update_registration <account_name> <pay_from_account> null true`
+
+Example:
 
 `wallet_account_update_registration mauritso mauritso null true`
 
 This will update the account mauritso, registers it as a delegate and pays the fee for the registration from the account mauritso.
 
-### If you don't already have an account/registered your name:
-`wallet_account_register <account_name> <pay_from_account> <public_data> <as_delegate>`
+####If you don't already have an account/registered your name:
 
-account_name is the name you want to register yourself as, this has to be unique.
+##### `wallet_account_register <account_name> <pay_from_account> null true`
 
-pay_from_account is the account you want to pay the registration fee from.
-
-public_data is the JSON data you want to put in the blockchain (put `null` for nothing)
-
-as_delegate do you want to register as a delegate? True or false.
+Example:
 
 `wallet_account_register mauritso mauritso null true`
 
 This will register the name mauritso, pay the fee for the registration from the local account mauritso and it will register mauritso as a delegate
 
-### Command explaination
+## Command explanation
 
 #####`wallet_account_register <account_name> <pay_from_account> <public_data> <as_delegate>`
 
@@ -59,5 +59,3 @@ Both commands take the same input, use `wallet_account_register` if you need to 
 * input type: Boolean (true/false)
 * Default input: `false` 
 * Explanation: Do you want to register as a delegate? Put true if you want to register as a delegate (Expensive), false of nothing if you don't. 
-
-
