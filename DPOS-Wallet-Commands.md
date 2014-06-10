@@ -7,10 +7,10 @@ Attempts add or remove <node> from the peer list or try a connection to <node> o
 `bitcoin_backupwallet <destination>`                                                                    
 Safely backup wallet data to destination, which can be a directory or a path with filename.
 
-bitcoin_dumpprivkey <bts_address>                                                                     
+`bitcoin_dumpprivkey <bts_address>      `                                                               
 Reveals the private key corresponding to <bitcoinaddress>
 
-bitcoin_encryptwallet <passphrase>                                                                    
+`bitcoin_encryptwallet <passphrase> `                                                                   
 Encrypts the wallet with <passphrase>.
 
 `bitcoin_getaccount <account_key> `                                                                     
