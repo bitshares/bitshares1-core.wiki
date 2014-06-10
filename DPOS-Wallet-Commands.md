@@ -9,14 +9,19 @@ Safely backup wallet data to destination, which can be a directory or a path wit
 
 bitcoin_dumpprivkey <bts_address>                                                                     
 Reveals the private key corresponding to <bitcoinaddress>
+
 bitcoin_encryptwallet <passphrase>                                                                    
 Encrypts the wallet with <passphrase>.
+
 bitcoin_getaccount <account_key>                                                                      
 Returns the account associated with the given address.
+
 bitcoin_getaccountaddress <account_name>                                                              
 Returns a current bitshare address for receiving payments to this account. If <account_name> does not exist, it will be created along with an associated new address that will be returned.
+
 bitcoin_getaddressesbyaccount <account_name>                                                          
 Returns the list of addresses for the given account.
+
 bitcoin_getbalance [account_name]                                                                     
 If [account] is not specified, returns the server's total available balance.
 If [account] is specified, returns the balance in the account.
@@ -24,12 +29,15 @@ If [account] is specified, returns the balance in the account.
 bitcoin_getblock <block_id>                                                                           
 Returns information about the block with the given hash.
 
-bitcoin_getblockcount                                                                                 Returns the number of blocks in the longest block chain
+bitcoin_getblockcount                                                                                 
+Returns the number of blocks in the longest block chain
 
-bitcoin_getblockhash <block_number>                                                                   Returns 
+bitcoin_getblockhash <block_number>                                                                   
+Returns 
 hash of block in best-block-chain at index provided
 
-bitcoin_getconnectioncount                                                                            Returns the number of fully-established connections to other nodes
+bitcoin_getconnectioncount                                                                            
+Returns the number of fully-established connections to other nodes
 
 bitcoin_getinfo                                                                                       Returns an object containing various state info.
 
@@ -37,27 +45,56 @@ bitcoin_getnewaddress <account_name>                                            
 
 bitcoin_getreceivedbyaddress <bts_address>                                                            Returns the amount received by <bitcoinaddress> in transactions. It correctly handles the case where someone has sent to the address in multiple transactions.
 
-bitcoin_importprivkey <wif_key> [account_name] [rescan]                                               Adds a private key (as returned by dumpprivkey) to your wallet. This may take a while, as a rescan is done, looking for existing transactions.
+bitcoin_importprivkey <wif_key> [account_name] [rescan]                                               
+Adds a private key (as returned by dumpprivkey) to your wallet. This may take a while, as a rescan is done, looking for existing transactions.
 
-bitcoin_listaccounts                                                                                  Returns Object that has account names as keys, account balances as values. TODO: balance in result type is asset
+bitcoin_listaccounts                                                                                  
+Returns Object that has account names as keys, account balances as values. TODO: balance in result type is asset
 bitcoin_listtransactions [account_name] [count] [from]                                                Returns up to [count] most recent transactions skipping the first [from] transactions for account [account]. If [account] not provided it'll return recent transactions from all accounts.
-bitcoin_sendfrom <fromaccount> <toaddresskey> <amount> [comment]                                      TODO: <amount> is a real and is rounded to 8 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using [minconf] confirmations. Returns the transaction ID if successful (not in JSON object).
-bitcoin_sendmany <fromaccount> <to_address_amounts> [comment]                                         amounts are double-precision floating point numbers
-bitcoin_sendtoaddress <address> <amount> [comment]                                                    <amount> is a real and is rounded to 8 decimal places. Returns the transaction ID <txid> if successful.
-bitcoin_settrxfee <amount>                                                                            <amount> is a real and is rounded to the nearest 0.00000001.
-bitcoin_signmessage <address> <message>                                                               Sign a message with the private key of an address.
-bitcoin_validatemessage <address>                                                                     Return information about <address>.
-bitcoin_verifymessage <address> <signature> <message>                                                 Verify a signed message.
-bitcoin_walletlock                                                                                    Removes the wallet encryption key from memory, locking the wallet. After calling this method, you will need to call walletpassphrase again before being able to call any methods which require the wallet to be unlocked.
-bitcoin_walletpassphrase <passphrase> <timeout>                                                       Stores the wallet decryption key in memory for <timeout> seconds.
-bitcoin_walletpassphrasechange <oldpassphrase> <newpassphrase>                                        Changes the wallet passphrase from <oldpassphrase> to <newpassphrase>
+bitcoin_sendfrom <fromaccount> <toaddresskey> <amount> [comment]                                      
+TODO: <amount> is a real and is rounded to 8 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using [minconf] confirmations. Returns the transaction ID if successful (not in JSON object).
+
+bitcoin_sendmany <fromaccount> <to_address_amounts> [comment]                                         
+amounts are double-precision floating point numbers
+bitcoin_sendtoaddress <address> <amount> [comment]                                                    
+<amount> is a real and is rounded to 8 decimal places. Returns the transaction ID <txid> if successful.
+
+bitcoin_settrxfee <amount>                                                                            
+<amount> is a real and is rounded to the nearest 0.00000001.
+
+bitcoin_signmessage <address> <message>                                                               
+Sign a message with the private key of an address.
+
+bitcoin_validatemessage <address>                                                                     
+Return information about <address>.
+
+bitcoin_verifymessage <address> <signature> <message>                                                 
+Verify a signed message.
+
+bitcoin_walletlock                                                                                    
+Removes the wallet encryption key from memory, locking the wallet. After calling this method, you will need to call walletpassphrase again before being able to call any methods which require the wallet to be unlocked.
+
+bitcoin_walletpassphrase <passphrase> <timeout>                                                       
+Stores the wallet decryption key in memory for <timeout> seconds.
+
+bitcoin_walletpassphrasechange <oldpassphrase> <newpassphrase>                                       
+Changes the wallet passphrase from <oldpassphrase> to <newpassphrase>
+
 blockchain_get_account_record <account_name>                                                          Retrieves the name record
+
 blockchain_get_account_record_by_id <name_id>                                                         Retrieves the name record for the given name_id
+
 blockchain_get_asset_record <symbol>                                                                  Retrieves the asset record by the ticker symbol
+
 blockchain_get_asset_record_by_id <asset_id>                                                          Retrieves the asset record by the id
+
 blockchain_get_block <block_id>                                                                       Retrieves the block header for the given block hash
+
 blockchain_get_block_by_number <block_number>                                                         Retrieves the block header for the given block number
-blockchain_get_blockcount                                                                             Returns the number of blocks in the longest block chain
+
+blockchain_get_blockcount                                                                             
+Returns the number of blocks in the longest block chain
+
 blockchain_get_blockhash <block_number>                                                               Returns hash of block in best-block-chain at index provided
 blockchain_get_config                                                                                 Returns static configuration parameters about the blockchain.
 blockchain_get_pending_transactions                                                                   Return a list of transactions that are not yet in a block.
