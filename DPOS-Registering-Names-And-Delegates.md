@@ -31,3 +31,13 @@ This will update the account mauritso, registers it as a delegate and pays the f
 `wallet_account_register mauritso mauritso null true`
 
 This will register the name mauritso, pay the fee for the registration from the local account mauritso and it will register mauritso as a delegate
+
+wallet_account_register <account_name> <pay_from_account> <public_data> <as_delegate>
+wallet_account_update_registration <account_name> <pay_from_account> <public_data> <as_delegate>
+
+account_name, input type: Account name
+pay_from_account, input type: Account name, Explanation: the account from which you will pay your name/delegate registration fee.
+public_data, input type: JSON, Explanation: data stored in the blockchain attached to your account. Default input `null`. Put `null` or nothing (only if you skip the as_delegate_argument too) here if you don't want to input anything.
+as_delegate, input type: Boolean (true/false)
+
+
