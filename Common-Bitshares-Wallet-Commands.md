@@ -2,6 +2,7 @@
 Returns version number and associated information for this client
 
 `bitcoin_addnode <node> <command>`
+
 Attempts add or remove <node> from the peer list or try a connection to <node> once, see network_add_node
 
 `bitcoin_backupwallet <destination>`                                                                    
