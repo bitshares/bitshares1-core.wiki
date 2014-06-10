@@ -137,7 +137,8 @@ display a list of commands, or detailed help on an individual command
 `network_add_node <node> <command>`                                                                    
 Attempts add or remove <node> from the peer list or try a connection to <node> once
 
-`network_broadcast_transaction <transaction_to_broadcast>`                                              Broadcast a previously-created signed transaction to the network
+`network_broadcast_transaction <transaction_to_broadcast>`   
+Broadcast a previously-created signed transaction to the network
 
 `network_get_advanced_node_parameters`                                                                  
 Sets advanced node parameters, used for setting up automated tests
