@@ -40,11 +40,11 @@ Returns the number of fully-established connections to other nodes
 
 `bitcoin_getinfo`                                                                                       Returns an object containing various state info.
 
-bitcoin_getnewaddress <account_name>                                                                  Returns a new bitcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account].
+`bitcoin_getnewaddress <account_name>`                                                                  Returns a new bitcoin address for receiving payments. If [account] is specified payments received with the address will be credited to [account].
 
-bitcoin_getreceivedbyaddress <bts_address>                                                            Returns the amount received by <bitcoinaddress> in transactions. It correctly handles the case where someone has sent to the address in multiple transactions.
+`bitcoin_getreceivedbyaddress <bts_address>`                                                            Returns the amount received by <bitcoinaddress> in transactions. It correctly handles the case where someone has sent to the address in multiple transactions.
 
-bitcoin_importprivkey <wif_key> [account_name] [rescan]                                               
+`bitcoin_importprivkey <wif_key> [account_name] [rescan]`                                               
 Adds a private key (as returned by dumpprivkey) to your wallet. This may take a while, as a rescan is done, looking for existing transactions.
 
 `bitcoin_listaccounts`                                                                                 
@@ -93,9 +93,9 @@ Changes the wallet passphrase from <oldpassphrase> to <newpassphrase>
 
 `blockchain_get_block <block_id>`                                                                       Retrieves the block header for the given block hash
 
-blockchain_get_block_by_number <block_number>                                                         Retrieves the block header for the given block number
+`blockchain_get_block_by_number <block_number>`                                                        Retrieves the block header for the given block number
 
-blockchain_get_blockcount                                                                             
+`blockchain_get_blockcount`                                                                             
 Returns the number of blocks in the longest block chain
 
 `blockchain_get_blockhash <block_number>`                                                              
@@ -116,7 +116,7 @@ Get detailed information about an in-wallet transaction
 `blockchain_list_delegates [first] [count]  `                                                           
 Returns the list of delegates sorted by vote
 
-blockchain_list_proposals [first] [count]                                                             
+`blockchain_list_proposals [first] [count]`                                                             
 Returns the list of delegates sorted by vote
 
 `blockchain_list_registered_accounts [first_account_name] [limit]`                                      
@@ -177,6 +177,7 @@ Add new account for receiving payments
 
 `wallet_account_register <account_name> <pay_from_account> [public_data] [as_delegate]`              
 Updates the data published about a given account
+For example, see https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates
 
 `wallet_account_rename <current_account_name> <new_account_name>`                                     
 Rename an account in wallet
@@ -186,6 +187,7 @@ Lists all transactions for the specified account
 
 wallet_account_update_registration <account_name> <pay_from_account> [public_data] [as_delegate]      
 Updates the data published about a given account
+For example, see https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates
 
 `wallet_add_contact_account <account_name> <account_key>`                                               
 Add new account for sending payments
