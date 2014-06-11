@@ -1,4 +1,4 @@
-`about`
+`about`   
 Returns version number and associated information for this client
 
 `bitcoin_addnode <node> <command>`    
