@@ -1,3 +1,5 @@
+This is a list of many of the commands available to use in the Bitshares Wallet.
+
 `about`   
 Returns version number and associated information for this client.    
 Example:                                               
