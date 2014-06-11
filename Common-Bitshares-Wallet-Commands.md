@@ -1,11 +1,11 @@
-`about`   
+###`about`   
 Returns version number and associated information for this client
-example of output:
-  "bitshares_toolkit_revision": "3d62b430efaf90752d6d90fce63019f1148c7481",
-  "bitshares_toolkit_revision_age": "41 hours ago",
-  "fc_revision": "5068e397361496f20c398fa79380734ec75f3158",
-  "fc_revision_age": "59 hours ago",
-  "compile_date": "compiled on Jun  9 2014 at 11:15:49"
+__example of output:__
+  __"bitshares_toolkit_revision": "3d62b430efaf90752d6d90fce63019f1148c7481",__
+  __"bitshares_toolkit_revision_age": "41 hours ago",__
+  __"fc_revision": "5068e397361496f20c398fa79380734ec75f3158",__
+  __"fc_revision_age": "59 hours ago",__
+  __"compile_date": "compiled on Jun  9 2014 at 11:15:49"__
 
 `bitcoin_addnode <node> <command>`    
 Attempts add or remove <node> from the peer list or try a connection to <node> once, see network_add_node
