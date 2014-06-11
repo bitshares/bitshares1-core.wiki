@@ -1,5 +1,5 @@
 `about`   
-Returns version number and associated information for this client 
+Returns version number and associated information for this client. 
 Here is an example of the output: 
 "bitshares_toolkit_revision": "3d62b430efaf90752d6d90fce63019f1148c7481"  
 "bitshares_toolkit_revision_age": "41 hours ago"  
