@@ -1,6 +1,6 @@
 `about`   
-Returns version number and associated information for this client
-example of output:
+Returns version number and associated information for this client 
+Here is an example of the output: 
 "bitshares_toolkit_revision": "3d62b430efaf90752d6d90fce63019f1148c7481"  
 "bitshares_toolkit_revision_age": "41 hours ago"  
 "fc_revision": "5068e397361496f20c398fa79380734ec75f3158"   
