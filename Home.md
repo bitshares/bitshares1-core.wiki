@@ -1,5 +1,9 @@
 Welcome to the bitshares_toolkit wiki!
 
+### Bitshares general
+
+* [Wallets, accounts, owners & active keys - The differences between Bitcoin and Bitshares](https://github.com/BitShares/bitshares_toolkit/wiki/Wallets,-accounts,-owner-&-active-keys,-addresses---The-differences-between-Bitcoin-and-Bitshares)
+
 ### Bitshares commands
 
 * [General](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-General)
@@ -21,5 +25,4 @@ Welcome to the bitshares_toolkit wiki!
 * [.p2p RPC interface specification](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-RPC-interface-specification)
 * [.p2p valid names and values](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-valid-names-and-values)
 * [.p2p validation rules](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-validation-rules)
-
 
