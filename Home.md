@@ -1,6 +1,6 @@
 Welcome to the bitshares_toolkit wiki!
 
-### Commands
+### Bitshares commands
 
 * [General](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-General)
 * [Bitcoin compatibility] (https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Bitcoin-compatibility)
@@ -17,9 +17,9 @@ Welcome to the bitshares_toolkit wiki!
 
 ### Bitshares DNS
 
-https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-Auction-Specification
-https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-RPC-interface-specification
-https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-valid-names-and-values
-https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-validation-rules
+* [.p2p auction specification](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-Auction-Specification)
+* [.p2p RPC interface specification](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-RPC-interface-specification)
+* [.p2p valid names and values](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-valid-names-and-values)
+* [.p2p validation rules](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-validation-rules)
 
 
