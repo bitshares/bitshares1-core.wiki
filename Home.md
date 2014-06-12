@@ -2,11 +2,11 @@ Welcome to the bitshares_toolkit wiki!
 
 ### Commands
 
-* https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Bitcoin-compatibility
-* https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Wallet
-* https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Blockchain
-* https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Network
-* https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-General
+* [General](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-General)
+* [Bitcoin compatibility] (https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Bitcoin-compatibility)
+* [Wallet](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Wallet)
+* [Blockchain](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Blockchain)
+* [Network](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Network)
 
 ### Guides
 
