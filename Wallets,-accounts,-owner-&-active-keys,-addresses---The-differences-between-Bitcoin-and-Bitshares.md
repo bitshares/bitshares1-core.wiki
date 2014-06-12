@@ -18,7 +18,7 @@ Each account has:
    * An owner key (master keypair)
    * A history of active keys, with one current active key (also called an "account key").
 
-Each public key is used as a "stealth address". Transactions are sent to and from accounts, which use the account to generate bitcoin-style addresses behind the scenes. These are not linkable to the account keys except by the sender and the receiver.
+An account key is used as a "stealth address". The client uses these to generate bitcoin-style addresses behind the scenes whenever the user makes a transactions. These are not linkable to the account keys except by the sender and the receiver.
 
 Each account can be "registered" or "unregistered". "Registered" means that the account and its public key are stored in the blockchain for everyone to see. Registered accounts are non-transferrable and their name cannot be changed. The owner key can be used to change the active key.
 
