@@ -18,6 +18,7 @@ Keep the *private key WIF format* (not the plain private key - actually keep bot
 For example:
 
 toast-delegate-1 :  XTS76f6d9qrsvYJjv3ycbWWihaZyYBNCjCmLDoKHrPTooJKCQKBtD
+
 toast-delegate-2 :  XTS6Sq54D8dNXRWeR9TLtMX4VqKDqfrQXBpC5dUkKA2ayrmUZVi2u
 
 
