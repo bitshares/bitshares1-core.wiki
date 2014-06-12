@@ -1,5 +1,6 @@
 ***
 #####`blockchain_get_blockhash`
+`blockchain_get_blockhash <block_number>`
 ##### Description: 
 Returns hash of block in best-block-chain at index provided
 #####Parameters:
@@ -15,6 +16,7 @@ getblockhash
 
 ***
 #####`blockchain_get_blockcount`
+`blockchain_get_blockcount`
 ##### Description: 
 Returns the number of blocks in the longest block chain
 #####Aliases:
@@ -23,6 +25,7 @@ getblockcount
 
 ***
 #####`blockchain_get_security_state`
+`blockchain_get_security_state`
 ##### Description: 
 Returns information about blockchain security level
 #####Aliases:
@@ -32,6 +35,7 @@ security_state
 
 ***
 #####`blockchain_list_registered_accounts`
+`blockchain_list_registered_accounts [first_account_name] [limit]`
 ##### Description: 
 Returns registered accounts starting with a given name upto a the limit provided
 #####Parameters:
@@ -51,6 +55,7 @@ Returns registered accounts starting with a given name upto a the limit provided
 
 ***
 #####`blockchain_list_registered_assets`
+`blockchain_list_registered_assets [first_symbol] [limit]`
 ##### Description: 
 Returns registered assets starting with a given name upto a the limit provided
 #####Parameters:
@@ -70,12 +75,14 @@ Returns registered assets starting with a given name upto a the limit provided
 
 ***
 #####`blockchain_get_pending_transactions`
+`blockchain_get_pending_transactions`
 ##### Description: 
 Return a list of transactions that are not yet in a block.
 
 
 ***
 #####`blockchain_get_transaction`
+`blockchain_get_transaction <transaction_id>`
 ##### Description: 
 Get detailed information about an in-wallet transaction
 #####Parameters:
@@ -89,6 +96,7 @@ Get detailed information about an in-wallet transaction
 
 ***
 #####`blockchain_get_block`
+`blockchain_get_block <block_id>`
 ##### Description: 
 Retrieves the block header for the given block hash
 #####Parameters:
@@ -102,6 +110,7 @@ Retrieves the block header for the given block hash
 
 ***
 #####`blockchain_get_block_by_number`
+`blockchain_get_block_by_number <block_number>`
 ##### Description: 
 Retrieves the block header for the given block number
 #####Parameters:
@@ -115,6 +124,7 @@ Retrieves the block header for the given block number
 
 ***
 #####`blockchain_get_account_record`
+`blockchain_get_account_record <account_name>`
 ##### Description: 
 Retrieves the name record
 #####Parameters:
@@ -130,6 +140,7 @@ blockchain_get_name
 
 ***
 #####`blockchain_get_account_record_by_id`
+`blockchain_get_account_record_by_id <name_id>`
 ##### Description: 
 Retrieves the name record for the given name_id
 #####Parameters:
@@ -145,6 +156,7 @@ blockchain_get_name_by_id
 
 ***
 #####`blockchain_get_asset_record`
+`blockchain_get_asset_record <symbol>`
 ##### Description: 
 Retrieves the asset record by the ticker symbol
 #####Parameters:
@@ -160,6 +172,7 @@ blockchain_get_asset
 
 ***
 #####`blockchain_get_asset_record_by_id`
+`blockchain_get_asset_record_by_id <asset_id>`
 ##### Description: 
 Retrieves the asset record by the id
 #####Parameters:
@@ -175,6 +188,7 @@ blockchain_get_asset_by_id
 
 ***
 #####`blockchain_list_delegates`
+`blockchain_list_delegates [first] [count]`
 ##### Description: 
 Returns the list of delegates sorted by vote
 #####Parameters:
@@ -196,6 +210,7 @@ blockchain_get_delegates
 
 ***
 #####`blockchain_list_proposals`
+`blockchain_list_proposals [first] [count]`
 ##### Description: 
 Returns the list of delegates sorted by vote
 #####Parameters:
@@ -217,6 +232,7 @@ blockchain_get_proposals
 
 ***
 #####`blockchain_get_proposal_votes`
+`blockchain_get_proposal_votes <proposal_id>`
 ##### Description: 
 Returns the list votes filed for a given proposal.
 #####Parameters:
@@ -228,3 +244,4 @@ Returns the list votes filed for a given proposal.
 
 #####Aliases:
 get_proposal_votes
+
