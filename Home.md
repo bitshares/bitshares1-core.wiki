@@ -12,7 +12,7 @@ Welcome to the bitshares_toolkit wiki!
 * [Blockchain](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Blockchain)
 * [Network](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Network)
 
-### Bitshares X Guides
+### DPOS Blockchain Guides
 
 * [Pre-launch setup (genesis block and seed nodes)](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-pre-launch-setup.md)
 * [Initial delegate setup guide](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates)
