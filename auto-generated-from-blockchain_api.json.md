@@ -9,6 +9,8 @@ Returns the list votes filed for a given proposal.
 
 * Input type: proposal_id
 
+#####Aliases:
+get_proposal_votes
 
 
 ***
@@ -28,6 +30,8 @@ Returns the list of delegates sorted by vote
 
 * Input type: uint32_t
 
+#####Aliases:
+blockchain_get_proposals
 
 
 ***
@@ -47,6 +51,8 @@ Returns the list of delegates sorted by vote
 
 * Input type: uint32_t
 
+#####Aliases:
+blockchain_get_delegates
 
 
 ***
@@ -60,6 +66,8 @@ Retrieves the asset record by the id
 
 * Input type: asset_id_type
 
+#####Aliases:
+blockchain_get_asset_by_id
 
 
 ***
@@ -73,6 +81,8 @@ Retrieves the asset record by the ticker symbol
 
 * Input type: asset_symbol
 
+#####Aliases:
+blockchain_get_asset
 
 
 ***
@@ -86,6 +96,8 @@ Retrieves the name record for the given name_id
 
 * Input type: name_id_type
 
+#####Aliases:
+blockchain_get_name_by_id
 
 
 ***
@@ -99,6 +111,8 @@ Retrieves the name record
 
 * Input type: account_name
 
+#####Aliases:
+blockchain_get_name
 
 
 ***
@@ -144,7 +158,6 @@ Get detailed information about an in-wallet transaction
 #####`blockchain_get_pending_transactions`
 ##### Description: 
 Return a list of transactions that are not yet in a block.
-#####Parameters:
 
 
 ***
@@ -189,14 +202,17 @@ Returns registered accounts starting with a given name upto a the limit provided
 #####`blockchain_get_security_state`
 ##### Description: 
 Returns information about blockchain security level
-#####Parameters:
+#####Aliases:
+alert_state
+security_state
 
 
 ***
 #####`blockchain_get_blockcount`
 ##### Description: 
 Returns the number of blocks in the longest block chain
-#####Parameters:
+#####Aliases:
+getblockcount
 
 
 ***
@@ -209,3 +225,7 @@ Returns hash of block in best-block-chain at index provided
 * Description: index of the block
 
 * Input type: uint32_t
+
+#####Aliases:
+getblockhash
+
