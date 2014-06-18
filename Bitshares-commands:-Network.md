@@ -114,3 +114,10 @@ Sets the list of peers this node is allowed to connect to
 `network_get_info`
 ##### Description: 
 Returns assorted information about the network settings and connections
+
+
+***
+#####`network_list_potential_peers`
+`network_list_potential_peers`
+##### Description: 
+Returns list of potential peers
