@@ -3,6 +3,9 @@ Welcome to the bitshares_toolkit wiki!
 ### Bitshares general
 
 * [Wallets, accounts, owners & active keys - The differences between Bitcoin and Bitshares](https://github.com/BitShares/bitshares_toolkit/wiki/Wallets,-accounts,-owner-&-active-keys,-addresses---The-differences-between-Bitcoin-and-Bitshares)
+* [All you need to know ... about Voting in DPOS](https://github.com/BitShares/bitshares_toolkit/wiki/AYNTK_Voting)
+* [All you need to know ... about TITAN](https://github.com/BitShares/bitshares_toolkit/wiki/AYNTK_TITAN)
+* [All you need to know ... about AngelShares](https://github.com/BitShares/bitshares_toolkit/wiki/AYNTK_AngelShares)
 
 ### Bitshares commands
 
