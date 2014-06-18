@@ -67,6 +67,20 @@ Return information about given BitShares address
 
 
 ***
+#####`wait`
+`wait <wait_time>`
+##### Description: 
+wait for specified amount of time
+#####Parameters:
+`wait_time`
+
+* Description: time in seconds to wait before accepting more input
+
+* Input type: uint32_t
+
+
+
+***
 #####`execute_command_line`
 `execute_command_line <input>`
 ##### Description: 
@@ -77,3 +91,60 @@ Execute the given command as if it were typed on the CLI
 * Description: The entire command input as if it were a CLI input
 
 * Input type: passphrase
+
+
+
+***
+#####`meta_help`
+`meta_help`
+##### Description: 
+Returns help information as JSON data
+
+
+***
+#####`list_errors`
+`list_errors [start_time]`
+##### Description: 
+returns a list of notable errors
+#####Parameters:
+`start_time`
+
+* Description: time of the first error
+
+* Input type: timestamp
+
+#####Aliases:
+errors
+
+
+***
+#####`list_errors_brief`
+`list_errors_brief [start_time]`
+##### Description: 
+returns a list of short summaries of notable errors
+#####Parameters:
+`start_time`
+
+* Description: time of the first error
+
+* Input type: timestamp
+
+
+
+***
+#####`write_errors_to_file`
+`write_errors_to_file [path] [start_time]`
+##### Description: 
+writes a list of notable errors to a file
+#####Parameters:
+`path`
+
+* Description: Where to dump the log file
+
+* Input type: string
+
+`start_time`
+
+* Description: time of the first error
+
+* Input type: timestamp
