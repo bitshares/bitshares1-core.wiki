@@ -115,6 +115,20 @@ Retrieves the block header for the given block hash
 
 
 ***
+#####`blockchain_get_transactions_for_block`
+`blockchain_get_transactions_for_block <block_id>`
+##### Description: 
+Retrieves the detailed transaction information for a block
+#####Parameters:
+`block_id`
+
+* Description: the id of the block to return
+
+* Input type: block_id_type
+
+
+
+***
 #####`blockchain_get_block_by_number`
 `blockchain_get_block_by_number <block_number>`
 ##### Description: 
@@ -146,15 +160,15 @@ blockchain_get_name
 
 ***
 #####`blockchain_get_account_record_by_id`
-`blockchain_get_account_record_by_id <name_id>`
+`blockchain_get_account_record_by_id <account_id>`
 ##### Description: 
-Retrieves the name record for the given name_id
+Retrieves the name record for the given account_id
 #####Parameters:
-`name_id`
+`account_id`
 
 * Description: the id of the name record to retrieve
 
-* Input type: name_id_type
+* Input type: account_id_type
 
 #####Aliases:
 blockchain_get_name_by_id
@@ -278,3 +292,84 @@ Returns the bid side of the order book for a given market
 
 #####Aliases:
 market_bids
+
+
+***
+#####`blockchain_list_current_round_active_delegates`
+`blockchain_list_current_round_active_delegates`
+##### Description: 
+returns the order of delegates that is fixed for the current round
+#####Aliases:
+current_delegates
+
+
+***
+#####`blockchain_list_blocks`
+`blockchain_list_blocks [first_block_number] [limit]`
+##### Description: 
+Returns the block headers for blocks in a range
+#####Parameters:
+`first_block_number`
+
+* Description: the first block to list
+
+* Input type: int32_t
+
+`limit`
+
+* Description: the maximum number of blocks to return
+
+* Input type: uint32_t
+
+#####Aliases:
+list_blocks
+
+
+***
+#####`blockchain_export_fork_graph`
+`blockchain_export_fork_graph [start_block] [end_block] [filename]`
+##### Description: 
+dumps the fork data to graphviz format
+#####Parameters:
+`start_block`
+
+* Description: the first block number to consider
+
+* Input type: uint32_t
+
+`end_block`
+
+* Description: the last block number to consider
+
+* Input type: uint32_t
+
+`filename`
+
+* Description: the filename to save to
+
+* Input type: string
+
+#####Aliases:
+export_forks
+
+
+***
+#####`blockchain_list_forks`
+`blockchain_list_forks`
+##### Description: 
+returns a list of all blocks for which there is a fork off of the main chain
+#####Aliases:
+list_forks
+
+
+***
+#####`blockchain_get_delegate_block_stats`
+`blockchain_get_delegate_block_stats <delegate_id>`
+##### Description: 
+Query the block production stats for a particular delegate
+#####Parameters:
+`delegate_id`
+
+* Description: Delegate whose block stats to query
+
+* Input type: account_id_type
