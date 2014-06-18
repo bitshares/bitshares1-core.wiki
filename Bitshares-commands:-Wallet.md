@@ -1016,15 +1016,78 @@ cancel_order
 
 ***
 #####`wallet_dump_private_key`
-`wallet_dump_private_key <account_address>`
+`wallet_dump_private_key <address_or_public_key>`
 ##### Description: 
-Reveals the private key corresponding to <bitsharesaddress>
+Reveals the private key corresponding to an address or public key
 #####Parameters:
-`account_address`
+`address_or_public_key`
 
-* Description: bitshares address of the private key, base58 string hash of public key
+* Description: a public key or address (based on hash of public key) of the private key
 
-* Input type: address
+* Input type: std::string
 
 #####Aliases:
 dump_private_key
+
+
+***
+#####`wallet_account_vote_summary`
+`wallet_account_vote_summary <account_name>`
+##### Description: 
+Returns the allocation of votes by this account
+#####Parameters:
+`account_name`
+
+* Description: the account to report votes on
+
+* Input type: account_name
+
+#####Aliases:
+votes
+
+
+***
+#####`wallet_account_export_private_key`
+`wallet_account_export_private_key <account_name>`
+##### Description: 
+returns the private key for this account in WIF format
+#####Parameters:
+`account_name`
+
+* Description: the name of the account key to export
+
+* Input type: account_name
+
+
+
+***
+#####`wallet_set_gui_setting`
+`wallet_set_gui_setting <name> <value>`
+##### Description: 
+Set a property in the GUI settings DB
+#####Parameters:
+`name`
+
+* Description: the name of the setting to set
+
+* Input type: string
+
+`value`
+
+* Description: the value to set the setting to
+
+* Input type: variant
+
+
+
+***
+#####`wallet_get_gui_setting`
+`wallet_get_gui_setting <name>`
+##### Description: 
+Get the value of the given setting
+#####Parameters:
+`name`
+
+* Description: The name of the setting to fetch
+
+* Input type: string
