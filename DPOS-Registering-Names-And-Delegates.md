@@ -36,6 +36,12 @@ Example:
 
 This will update the account user123, registers it as a delegate and pays the fee for the registration from the account user123.
 
+## That's it! You are registered as a delegate.
+
+
+***
+
+
 ## Command explanation
 
 #####`wallet_account_register <account_name> <pay_from_account> <public_data> <as_delegate>`
