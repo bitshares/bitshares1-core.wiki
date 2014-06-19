@@ -1,3 +1,7 @@
+## Create a wallet if you don't have one yet
+
+`wallet_create mywallet`
+
 ## Create an unlisted account
 
 #####`wallet_account_create <account_name>`
