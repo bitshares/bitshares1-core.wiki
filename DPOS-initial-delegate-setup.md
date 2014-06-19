@@ -8,16 +8,16 @@ OSX: https://github.com/BitShares/bitshares_toolkit/blob/master/BUILD_OSX.md
 
 #### Wipe your old data-dir
 
-Ubuntu: `rm -r ~/.BitShares\ XTS`
+Ubuntu: `rm -r ~/.BitSharesXTS`
 
-OSX: `rm -r ~/Library/Application\ Support/BitShares\ XTS`
+OSX: `rm -r ~/Library/Application\ Support/BitSharesXTS`
 
 #### Run the client with `screen` and `gdb`
 
 Ubuntu
 
     sudo apt-get install gdb
-    cd bitshares_toolkit/programs/client
+    cd ~/bitshares_toolkit/programs/client
     screen -S delegate
     gdb ./bitshares_client
     > run
