@@ -2,6 +2,8 @@
 
 `wallet_create mywallet`
 
+`wallet_unlock 999999`
+
 ## Create an unlisted account
 
 #####`wallet_account_create <account_name>`
