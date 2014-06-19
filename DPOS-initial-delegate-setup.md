@@ -24,7 +24,7 @@ Ubuntu
 
 OSX:
 
-    cd bitshares_toolkit/programs/client
+    cd ~/bitshares_toolkit/programs/client
     screen -S delegate
     lldb ./bitshares_client
     > run
