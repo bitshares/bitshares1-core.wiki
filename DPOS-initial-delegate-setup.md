@@ -64,7 +64,7 @@ Create a wallet and import your keys:
 
 Check:
 
-    mywallet (unlocked) >>> wallet_list_receive_accounts
+    mywallet (unlocked) >>> wallet_list_my_accounts
     NAME                     BALANCE                  KEY                                                             REGISTERED            TRUST LEVEL
     delegate27 (delegate)    0.000000 XTS             XTS76cg4RRmhS6vQR3CFPVGsjpcZaYyogak14v56VWewQThyZ31Qh           2014-06-01T00:00:00   0
 
