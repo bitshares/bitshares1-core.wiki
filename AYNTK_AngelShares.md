@@ -9,8 +9,10 @@ _The goal is to have an article we can use to construct a FAQ for a technical de
 
 ##What is the exchange ratio BTC/PTS to AGS?
  * There is no exchange ratio
- * each day (for 200 days) 10000 AGS are auctioned to whoever donated to the Angel address
- * if 100 people donate each 1 PTS and 1 BTC to the Angel address each one of them would get the same stake of  2*(5000/1) AGS
+ * The first 10,000 AGS was reserved for Keyhotee Founders
+ * Each day (starting 2014-01-01 and for 199 days) 10,000 AGS are auctioned to whoever donated to the Angel address
+ * 5,000 AGS are auctioned for PTS donations, and 5,000 AGS are auctioned for BTC donations
+ * So on a given day, the AGS you receive will equal `(5000/total PTS donated that day)*(amount of PTS you donated that day) + (5000/total BTC donated that day)*(amount of BTC you donated that day)`
  * That's ultimately 2,000,000 total shares, just like PTS.
 
 ##What are the Angel addresses?
