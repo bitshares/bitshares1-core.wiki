@@ -42,7 +42,14 @@ Example:
 
 This will update the account user123, registers it as a delegate and pays the fee for the registration from the account user123.
 
-## That's it! You are registered as a delegate.
+
+## Enable delegate block production
+
+Wait until your registration confirms, then:
+
+`wallet_enable_delegate_block_production user123`
+
+## That's it! You are registered as a delegate and producing blocks.
 
 
 ***
