@@ -24,6 +24,7 @@ description of the ecosystem._
   * You do not have your machine synchronized with the network: (time, latest block)
   * You do not have enough votes to be nominated as block-producing delegate
 If you run: `blockchain_list_delegates 1 200` you will see the 200 registered delegates with the most votes. If your delegate is among the first 101, you are allowed to produce blocks. If not, you need to collect new votes for your delegate.
+  * You have not enabled block production in your wallet (see wallet_enable_delegate_block_production command)
 
 ##How do I get 'votes'?
 * You need to persuade others to give trust to your delegate by running: `wallet_set_delegate_trust_level <delegate_name> [trust_level]` (trust_level > 0)
