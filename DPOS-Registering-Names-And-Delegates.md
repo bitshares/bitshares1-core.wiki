@@ -47,7 +47,7 @@ This will update the account user123, registers it as a delegate and pays the fe
 
 Wait until your registration confirms, then:
 
-`wallet_enable_delegate_block_production user123`
+`wallet_enable_delegate_block_production user123 true`
 
 ## That's it! You are registered as a delegate and producing blocks.
 
