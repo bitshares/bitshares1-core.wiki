@@ -30,15 +30,15 @@ If you run: `blockchain_list_delegates 1 200` you will see the 200 registered de
 * You need to persuade others to give trust to your delegate by running: `wallet_set_delegate_trust_level <delegate_name> [trust_level]` (trust_level > 0)
 * Whenever an other user gives trust to your delegate **and** transfers (parts of) his stake that particular stake **may** vote in favor for your delegate.
 * If a user trusts more than one delegate, the wallet selects a delegate to which the stake votes for.
-* You can take a look at which delegates your stakes for for by running: `wallet_list_unspent_balances`
+* You can take a look at which delegates your stakes vote for by running: `wallet_list_unspent_balances`
 
 ##What is trust in the wallet?
 * The 'trust' given in the wallet is a feature to simplify voting and making it easy for non-techs to participate
-* Imaging, the max amount of stake that can vote for a delegate is 1% of all XTS. If you make a transaction further voting for that particular delegate, your transaction becomes invalid.
+* The max amount of stake that can vote for a delegate is 1% of all XTS. A transaction which raises the stake voting for any particular delegate to more than 1% is invalid.
 * Thus, the wallet determines (by optimization of several criteria) which trusted delegate gets the vote
 
 ##How are 'votes' counted?
-* If a transactions sends A XTS and votes for your delegate you get A votes
+* If a transaction sends N XTS and votes for a given delegate, that delegate receives N votes
 
 ##Is there an anti-vote?
 * Yes there is. You can set the an anti-trust by running:  `wallet_set_delegate_trust_level <delegate_name> [trust_level]` (trust_level **<** 0)
