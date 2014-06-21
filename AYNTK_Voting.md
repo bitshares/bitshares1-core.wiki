@@ -10,7 +10,7 @@ description of the ecosystem._
 * A delegate (101 delegates currently exist in BitShares XT-test) is an authority that is allowed to produce and broadcast blocks.
 * Producing a block consists of collecting transactions of the P2P network and signing it with the delegate's private key.
 * In each round, all 101 delegates need to build one and only one block.
-* Your delegates (if you run one) spot in the round is assigned randomly at the end of the previous block
+* Your delegate's (if you run one) spot in the round is assigned randomly at the end of the previous block
 
 ##How do I become a delegate?
 * You need to register a name in the blockchain with the 'delegate'-flag set: i.e. (see the 'true)
