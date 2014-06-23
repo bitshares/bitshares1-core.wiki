@@ -59,9 +59,9 @@ Wait until your registration confirms, then:
 
 ## Command explanation
 
-#####`wallet_account_register <account_name> <pay_from_account> <public_data> <as_delegate>`
+#####`wallet_account_register <account_name> <pay_from_account> <public_data> <pay_rate>`
 
-#####`wallet_account_update_registration <account_name> <pay_from_account> <public_data> <as_delegate>`
+#####`wallet_account_update_registration <account_name> <pay_from_account> <public_data>`
 
 Both commands take the same input, use `wallet_account_register` if you need to register your name (it has to be unique and an existing local account in this case) and use `wallet_account_update_registration` if your name is already registered but you want to update it.
 
@@ -78,7 +78,7 @@ Both commands take the same input, use `wallet_account_register` if you need to 
 * Default input: `null`
 * Explanation: Data stored in the blockchain attached to your account. Put `null` or nothing (only if you skip the as_delegate_argument too) here if you don't want to input anything.
 
-#####`as_delegate`
+#####`pay_rate`
 * Input type: Boolean (true/false)
-* Default input: `false` 
-* Explanation: Do you want to register as a delegate? Put true if you want to register as a delegate (Expensive), false of nothing if you don't. 
+* Default input: `255` 
+* Explanation: Any value between 0 and 100 will register you as a delegate with the given percent pay rate. Any value between 100 and 255 (8-bit negative 1) will register you as a non-delegate.
