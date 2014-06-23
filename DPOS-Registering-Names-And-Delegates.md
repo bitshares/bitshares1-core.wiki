@@ -16,7 +16,7 @@ This will create a local account with the name user123.
 
 From here on `account_name` will be an existing unlisted account, you will need to create a local account to continue.
 
-## How to get an account/register your name
+## How to register as a non-delegate
 
 #####`wallet_account_register <account_name> <pay_from_account>`
 
@@ -34,13 +34,15 @@ Registers the local account user123, pays the fee from the local account name us
 
 ## How to register as a delegate
 
-#####`wallet_account_update_registration <account_name> <pay_from_account> null true`
+#####`wallet_account_register <account_name> <pay_from_account> null <pay_rate>`
 
 Example:
 
-`wallet_account_update_registration user123 user123 null true`
+`wallet_account_register user123 user123 null 50`
 
 This will update the account user123, registers it as a delegate and pays the fee for the registration from the account user123.
+
+The `pay_rate` argument is a value between 0 and 100 which specifies what percent of transaction fees are kept by the delegate. `100 - pay_rate` percent of the fees will be destroyed as dividends.
 
 
 ## Enable delegate block production
