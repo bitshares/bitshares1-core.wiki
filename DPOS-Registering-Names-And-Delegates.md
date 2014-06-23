@@ -42,7 +42,7 @@ Example:
 
 This will update the account user123, registers it as a delegate and pays the fee for the registration from the account user123.
 
-The `pay_rate` argument is a value between 0 and 100 which specifies what percent of transaction fees are kept by the delegate. `100 - pay_rate` percent of the fees will be destroyed as dividends.
+The `pay_rate` argument is a value between 0 and 100 which specifies what percent of transaction fees are kept by the delegate. `100 - pay_rate` percent of the fees will be destroyed to decrease the total supply.
 
 
 ## Enable delegate block production
