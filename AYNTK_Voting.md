@@ -4,6 +4,13 @@ me and I will add it._
 _The goal is to have an article we can use to construct a FAQ for a technical
 description of the ecosystem._
 
+
+***
+This article is outdated as of most recent switch to "Approval voting". Stay tuned!
+***
+
+
+
 # All about Voting in DPOS
 
 ##What is a delegate?
