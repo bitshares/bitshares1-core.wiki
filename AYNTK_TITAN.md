@@ -45,5 +45,12 @@ describes that transactions performed are anonymous by default.
 * This is a variation of stealth addresses (http://www.coindesk.com/stealth-addresses-secret-bitcoin-privacy) that leverages the name system to solve the first part of the problem.
 * Just type: `wallet_transfer AMOUNT UNIT sender receiver memo`
 
+##Are read-only/watch-only keys possible with TITAN?##
+Yes. The basic support is already in place.
+
+##Where can I find more about about the various types keys used in TITAN##
+We have a dedicated article about the key structures in place in this wiki:
+* [Wallets, accounts, owners & active keys - The differences between Bitcoin and Bitshares](https://github.com/BitShares/bitshares_toolkit/wiki/Wallets,-accounts,-owner-&-active-keys,-addresses---The-differences-between-Bitcoin-and-Bitshares)
+
 ##What advanced features does it have?
 * Ability to encode a message and 'from' data into the transaction for payment details, much like a 'purpose field'
