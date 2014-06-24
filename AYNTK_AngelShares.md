@@ -5,7 +5,7 @@ _The goal is to have an article we can use to construct a FAQ for a technical de
 
 ## What are AngelShares (AGS)?
  * AngelShares (AGS) are intended to raise funds for the development of the BitShares toolkit.
- * By donating to the Angel addresses you get an initial stake an future BitShares DACs.
+ * By donating to the Angel addresses you are recognized in future BitShares DACs.
 
 ##What is the exchange ratio BTC/PTS to AGS?
  * There is no exchange ratio
