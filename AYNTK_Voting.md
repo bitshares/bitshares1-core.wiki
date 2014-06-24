@@ -7,6 +7,8 @@ description of the ecosystem._
 
 ***
 This article is outdated as of most recent switch to "Approval voting". Stay tuned!
+https://bitsharestalk.org/index.php?topic=5164.msg67657#msg67657
+https://bitsharestalk.org/index.php?topic=5205.0
 ***
 
 
