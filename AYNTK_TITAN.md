@@ -54,3 +54,7 @@ We have a dedicated article about the key structures in place in this wiki:
 
 ##What advanced features does it have?
 * Ability to encode a message and 'from' data into the transaction for payment details, much like a 'purpose field'
+
+##Sources##
+* https://bitsharestalk.org/index.php?topic=4887.msg64091#msg64091
+* https://bitsharestalk.org/index.php?topic=4699.0
