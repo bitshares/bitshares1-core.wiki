@@ -1,7 +1,7 @@
 Welcome to the bitshares_toolkit wiki!
 
 ### Bitshares general
-
+* [Why use BitShares over any other CryptoCurrency?](https://github.com/BitShares/bitshares_toolkit/wiki/WhyBitShares)
 * [Wallets, accounts, owners & active keys - The differences between Bitcoin and Bitshares](https://github.com/BitShares/bitshares_toolkit/wiki/Wallets,-accounts,-owner-&-active-keys,-addresses---The-differences-between-Bitcoin-and-Bitshares)
 * All you need to know ... about Bitshares XT
 * All you need to know ... about Bitshares X
