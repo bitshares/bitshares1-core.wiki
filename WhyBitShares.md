@@ -47,13 +47,9 @@
   The DAC is completely shareholder run
 
 ## Conclusion
-Bitshares solves some major problems of bitcoin and does not overcomplicate
-things in the way that Ethereum does. When you view these crypto currencies
-networks through metaphor of a company you realize how misinformed people are
-about how these networks should be designed. It is imperative that the
-developers of a crypto currency network have a solid understanding of economics
-and I believe that Dan Larimer and his team have the best economic perspective
-in the crypto currency space. To be honest if you truly evaluate the
-fundamentals ethereum is just not even comparable, both as a crypto network and
-as an investment. People need to stop buying into hype and do the necessary
-research before they invest.
+Bitshares solves some major problems of bitcoin and keeps the complexity rather
+small. When you view other crypto currencies networks through metaphor of a
+company you realize how misinformed people are about how these networks should
+be designed. It is imperative that the developers of a crypto currency network
+have a solid understanding of economics and I believe that Dan Larimer and his
+team have the best economic perspective in the crypto currency space.
