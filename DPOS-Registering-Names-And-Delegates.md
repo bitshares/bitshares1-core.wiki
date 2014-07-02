@@ -49,7 +49,7 @@ The `pay_rate` argument is a value between 0 and 100 which specifies what percen
 
 Wait until your registration confirms, then:
 
-`wallet_enable_delegate_block_production user123 true`
+`wallet_delegate_set_block_production user123 true`
 
 ## That's it! You are registered as a delegate and producing blocks.
 
