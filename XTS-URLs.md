@@ -1,0 +1,10 @@
+The BitSharesXT GUI wallet supports handling URLs with the custom xts: scheme. URLs of this scheme can be used to access certain information within the BitShares UI, such as an account page; or to perform an action within the BitShares network, such as voting for a delegate or making a transfer. Note that URLs which perform actions visible to the network will not be processed without confirmation from the owner of the wallet, so a URL which makes a transfer will automatically fill out the transfer form, but the user is still required to unlock his wallet and confirm the action.
+
+The URL types currently supported are documented below. 
+
+* Go to profile
+ * xts:_profile-name_
+* Add new contact with name
+ * xts:_name_:_XTSaccountkey_
+* Vote for delegate
+ * xts:_delegate-name_/{approve|disapprove}
