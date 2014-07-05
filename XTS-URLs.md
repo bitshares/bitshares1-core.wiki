@@ -11,3 +11,6 @@ The URL types currently supported are documented below. Unformatted text is to b
 * Go to block
  * xts:Block/num/_block-number_
  * xts:Block/_block-id_
+* Go to transaction
+ * xts:Trx/_transaction-id_
+ * Note that _transaction-id_ above may be a prefix, as long as at least 8 characters are present
