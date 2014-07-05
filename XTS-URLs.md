@@ -8,3 +8,6 @@ The URL types currently supported are documented below. Unformatted text is to b
  * xts:_name_:_XTSaccountkey_
 * Vote for delegate
  * xts:_delegate-name_/{approve|disapprove}
+* Go to block
+ * xts:Block/num/_block-number_
+ * xts:Block/_block-id_
