@@ -84,3 +84,17 @@ Check:
 Some while later (max 50 minutes), you should see your "blocks produced" go up.
 
 If you want to stay voted in, you should probably [create a new delegate](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates) to campaign as, as a nameless initial delegate is unlikely to stay a delegate for long.
+
+#### Why am I not producing blocks?
+* register a name as delegate on the blockchain
+* to be approved/votes and be within the top 101 delegates
+* more than 5 connections
+* blockproduction enabled
+* wallet unlocked
+
+#### Connectivity
+```
+network_set_advanced_node_parameters {"desired_number_of_connections":50,  "maximum_number_of_connections": 100}
+```
+
+This will maximize your connectivity.
