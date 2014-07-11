@@ -68,7 +68,7 @@ If you run: `blockchain_list_delegates` you will see the 200 registered delegate
 ##Is there an anti-vote?
 * Not any more. After discovering [emski's
   attack](https://bitsharestalk.org/index.php?topic=5164.msg67657#msg67657) the
-  developers decided to move over and apply **Approval Voting**
+  developers decided to use **Approval Voting**
 
 ### Sources:
  * https://bitsharestalk.org/index.php?topic=5164.msg67657#msg67657
