@@ -7,6 +7,8 @@ BitShares XT supports logging in to websites using an identity on the blockchain
 
 The login protocol is implemented using [[BitShares XTS URLs|XTS URLs]]. This allows a fluid user experience, in which the user can securely authenticate to the website with her BitShares wallet instead of a password, and the server need not store any passwords or implement its own authentication system.
 
+A PHP script which demonstrates the BitShares XT Login protocol is available [here](https://github.com/BitShares/qt_wallet/blob/master/login.php).
+
 ## The Protocol
 
 The BitShares XT Login protocol involves four steps:
