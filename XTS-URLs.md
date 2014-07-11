@@ -16,3 +16,4 @@ The URL types currently supported are documented below. Unformatted text is to b
  * Note that _transaction-id_ above may be a prefix, as long as at least 8 characters are present
 * Login to website
  * xts:Login/_server-one-time-public-key_/_signature-of-one-time-public-key-with-account-key_/www.server.com:port/path/to/login.php
+ * For more information on the BitShares XT Login protocol, see [[here|BitShares XT Login]].
