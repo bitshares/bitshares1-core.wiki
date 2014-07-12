@@ -13,7 +13,7 @@ A PHP script which demonstrates the BitShares XT Login protocol is available [he
 
 The BitShares XT Login protocol involves four steps:
 
-1. The server creates a Login URL containing the server's authentication tokens and the URL of the page the server uses to authenticate users, and embeds it in a page
+1. The server creates a Login URL containing the server's authentication tokens and the URL of the page the server uses to authenticate users, and embeds it in a web page viewed by the user
 1. The user opens the URL, which triggers the BitShares client to verify the server's tokens and ask the user if they wish to log in with the authenticated server
 1. The BitShares client opens a new browser window to the page the server specified in the Login URL, with the client's authentication tokens in the query string
 1. The server receives the page request, verifies and expires the tokens, and starts an authenticated session with the client
@@ -21,13 +21,13 @@ The BitShares XT Login protocol involves four steps:
 Only steps 1 and 3 involve network communications, making the protocol a fast and simple two-way handshake. After completing step 4, the server holds the client's public key on BitShares XT (which was not leaked to an eavesdropper), and both the browser and server hold a shared secret. We now examine each of these four steps in detail.
 
 ### Step One
-The server calls wallet_login_start on a local BitShares RPC server, which generates a one-time key pair and returns a Login URL of the following format:
+The server calls ``wallet_login_start`` on a local BitShares RPC server, which generates a one-time key pair and returns a Login URL of the following format:
 ``xts:Login/SO/SO'/``
 ``SO`` is the server's one-time public key, and ``SO'`` is a signature of ``SO`` generated with the server's private BitShares account key, ``Sa``. The server appends its domain and login page path to the URL, and embeds it in a page to be viewed by the client. The final URL in the page is formatted as:
 ``xts:Login/SO/SO'/www.example.com/login.php``
 
 ### Step Two
-When the client opens the Login URL, it is passed to the client's local BitShares wallet for processing. The wallet parses out ``SO`` and ``SO'``, and uses these two to derive ``SA``, the server's public account key. The wallet looks up this key on the blockchain and retrieves the server's registered account name. If the server has not registered its account key on the blockchain, the URL is invalid and the login fails.
+When the user opens the Login URL, it is passed to her local BitShares wallet for processing. The wallet parses out ``SO`` and ``SO'``, and uses these two to derive ``SA``, the server's public account key. The wallet looks up this key on the blockchain and retrieves the server's registered account name. If the server has not registered its account key on the blockchain, the URL is invalid and the login fails.
 
 The wallet prompts the user asking them if they wish to log in, showing them the server's verified account name on the blockchain.
 
