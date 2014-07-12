@@ -13,7 +13,7 @@ A PHP script which demonstrates the BitShares XT Login protocol is available [he
 
 The BitShares XT Login protocol involves four steps:
 
-1. The server creates a Login URL containing the server's authentication tokens and the page the server uses to authenticate users, and embeds it in a page
+1. The server creates a Login URL containing the server's authentication tokens and the URL of the page the server uses to authenticate users, and embeds it in a page
 1. The user opens the URL, which triggers the BitShares client to verify the server's tokens and ask the user if they wish to log in with the authenticated server
 1. The BitShares client opens a new browser window to the page the server specified in the Login URL, with the client's authentication tokens in the query string
 1. The server receives the page request, verifies and expires the tokens, and starts an authenticated session with the client
