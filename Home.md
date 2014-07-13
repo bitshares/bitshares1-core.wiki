@@ -12,6 +12,8 @@ Welcome to the bitshares_toolkit wiki!
 * All you need to know ... about BitAssets and trading
 * All you need to know ... about the fees and costs in the BitShares ecosystem
 * All you need to know ... about Delegates
+* [[BitShares XT Login]]
+* [[XTS URLs]]
 
 ### BitShares Commands
 
