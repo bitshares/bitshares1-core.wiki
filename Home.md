@@ -34,3 +34,19 @@ Welcome to the bitshares_toolkit wiki!
 * [.p2p RPC interface specification](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-RPC-interface-specification)
 * [.p2p valid names and values](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-valid-names-and-values)
 * [.p2p validation rules](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-validation-rules)
+
+### Migrated from `docs/` (mostly out of date!)
+* [[Blockchain Library]]
+* [[Overview of client startup]]
+* [[Delegate Registration]]
+* [[Delegated Proof of Stake]]
+* [[DPOS Fork]]
+* [[Launching a DPOS blockchain]]
+* [[DPOS Manual Testing]]
+* [[Network]]
+* [[P2P Design Notes]]
+* [[Registering Names]]
+* [[Regression Testing]]
+* [[Design of RPC API methods]]
+* [[Verification Algorithm]]
+* [[BitShares Wallet High Level Specification]]
