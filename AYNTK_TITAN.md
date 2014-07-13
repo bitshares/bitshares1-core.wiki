@@ -46,7 +46,7 @@ describes that transactions performed are anonymous by default.
 * Just type: `wallet_transfer AMOUNT UNIT sender receiver memo`
 
 ##Are read-only/watch-only keys possible with TITAN?##
-Yes. The basic support is already in place.
+Yes. The basic support is already in place, but not implemented at this time.   
 
 ##Where can I find more about about the various types keys used in TITAN##
 We have a dedicated article about the key structures in place in this wiki:
