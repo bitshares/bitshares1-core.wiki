@@ -94,9 +94,9 @@ Developing and Testing a Single Test
 The above command runs all the tests in the regresssion_tests directory. 
 While developing a test, you will often only want to run your test. 
 The easiest way to do this right now is to name it on the command line:
-@code
+```
 ./wallet_tests -t regression_tests_without_network/transfer_test
-@code
+```
 
 Creating a Regression Test
 --------------------------
