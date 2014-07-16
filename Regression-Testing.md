@@ -32,7 +32,7 @@ client1 --input-log=client1.log --upnp=false
 client2 --input-log=client2.log --upnp=false
 ```
 
-The --input-log says to create one client named client1 and send it CLI input
+The `--input-log` says to create one client named client1 and send it CLI input
 commands from client1.log and create a second client named client2 and send
 it CLI input commands from client2.log. Each client can also be configured
 with other bitshares command line arguments as desired (e.g. --unpn=false).
@@ -42,7 +42,7 @@ Multiple --input-logs args can be passed to a client.
 -----------------------------------
 
 If no data-dir is supplied as a command-line argument (this is the preferred
-operation for regression tests except for one's testing this specific functionality),
+operation for regression tests except for tests that are testing this specific functionality),
 the regression test run will be recorded in an output directory parallel to the
 bitshares_toolkit source directory. For example, if your source is located in:
 
@@ -62,14 +62,14 @@ then the regression tests output will be stored as:
 ```
 
 The CLI output logs in these directories can be visually diffed for changes whenever
-there is a mismatch between an input log file located under the regression_tests directory and
-the corresponding output log file located under the regression_tests_output directory.
+there is a mismatch between an input log file located under the `regression_tests` directory and
+the corresponding output log file located under the `regression_tests_output` directory.
 
 The test generates an "expected_output" file for each client in the test. This expected_output
 file is a concatenation of all the files fed to the client via --input-log. After all
 clients have completed (due to each receiving a "quit" command), the test system does
 a binary comparison between each expected_output file and the corresponding client's
-console.log. The expected_output files are in regression_tests_output under the given
+console.log. The expected_output files are in `regression_tests_output` under the given
 test directory. The console.log files are located in the data dirs (under the test
 directory in regression_tests_output).
 
@@ -77,7 +77,9 @@ In the event that a test fails due to a binary mismatch, you can diff the expect
 and the failing console.log to see what caused the test failure. If an output formatting
 change caused the test to fail, you only need to cut/paste the appropriate lines
 from the console.log file to the test files located in regression_tests directory
-in the repo.
+in the git repository. On windows, you can keep a kdiff session running that compares the actual output
+and the expected output and refresh to see the differences each time you make a change and re-run a
+test.
 
 ## Launching the Regression Tests
 ------------------------------
