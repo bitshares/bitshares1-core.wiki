@@ -136,7 +136,7 @@ To create a regression test, you need to perform the following steps:
 4. You can execute an input-log script directly from the CLI so that you don't have to manually
    type all the commands of commonly used setup scripts. For example, to create a wallet, you
    can type:
-   `execute_script regression_tests\_common_logs\create_and_unlock_wallet.log`
+   `execute_script regression_tests/_common_logs/create_and_unlock_wallet.log`
 5. Generally, you should type "quit" as the last line in your script to avoid the test
    stopping at a command prompt and prompting for console input after the script finishes.
    However, you may want to temporarily remove the quit from a test when you'd like to
