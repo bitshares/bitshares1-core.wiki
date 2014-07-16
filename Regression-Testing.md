@@ -71,7 +71,17 @@ clients have completed (due to each receiving a "quit" command), the test system
 a binary comparison between each expected_output file and the corresponding client's
 console.log. The expected_output files are in `regression_tests_output` under the given
 test directory. The console.log files are located in the data dirs (under the test
-directory in regression_tests_output).
+directory in regression_tests_output). For example, if you run a test called `wallet_asset_test`
+with two clients called `blockmaker` and `transactor`, four result files will be created when you run the test:
+
+```
+regression_tests_output\regression_tests\wallet_asset\expected_output_blockmaker.log
+regression_tests_output\regression_tests\wallet_asset\blockmaker\console.log
+
+regression_tests_output\regression_tests\wallet_asset\expected_output_transactor.log
+regression_tests_output\regression_tests\wallet_asset\transactor\console.log
+```
+These two pairs of files are binary diffed by the test platform to detect any errors.
 
 In the event that a test fails due to a binary mismatch, you can diff the expected_output file
 and the failing console.log to see what caused the test failure. If an output formatting
