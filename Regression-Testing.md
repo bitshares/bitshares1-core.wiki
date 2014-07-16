@@ -102,22 +102,24 @@ Creating a Regression Test
 --------------------------
 To create a regression test, you need to perform the following steps:
 
-1. Create a new test directory under test\regression_tests (e.g. my_test)
+1. Create a new test directory under `test\regression_tests` (e.g. my_test)
 2. Record a log session using the bitshares client for each client that will
    be involved in your test, and copy the console.log for that client to your
    test directory, renaming the log files so that they don't conflict with each other.
    You can add delays between the execution of commands in your script
-   using the "wait" command (e.g. "wait 60" to wait 60 seconds before executing the next command).
+   using the "wait" command (e.g. `wait 60` to wait 60 seconds before executing the next command).
+   There are also commands that delay in terms of block intervals that can be used when
+   you need to wait for a transaction to be included into a block.
    To record a session, you should be running a client that is configured to use the "test genesis
    block" and that will just connect up to your other "test clients". The test genesis block is
-   located in bitshares_toolkit\tests\test_genesis.json. The public/private key pairs for
+   located in `bitshares_toolkit\tests\test_genesis.json`. The public/private key pairs for
    the delegates in this test genesis block are stored in 
-   bitshares_toolkit\tests\test_genesis.json.keypairs. These two files were originally created
-   by running "wallet_tests.exe --t make_test_genesis_block". 
+   `bitshares_toolkit\tests\test_genesis.json.keypairs`. These two files were originally created
+   by running `wallet_tests.exe --t make_test_genesis_block`. 
 3. To record a test log session with  one or more clients, you can run these batch scripts: 
-   client0.bat, client1.bat, client2.bat.
+   `client0.bat`, `client1.bat`, `client2.bat`.
    These scripts will spawn clients that just run locally and connect to each other. They store
-   their datadirs in bitshares_toolkit\regression_tests\_new_test, so be sure you delete this directory before you commit.
+   their datadirs in `bitshares_toolkit\regression_tests\_new_test`, so be sure you delete this directory before you commit.
 4. Generally, you should type "quit" as the last line in your script to avoid the test
    stopping at a command prompt and prompting for console input after the script finishes.
    However, you may want to temporarily remove the quit from a test when you'd like to
@@ -129,7 +131,7 @@ To create a regression test, you need to perform the following steps:
    For example, if your test is performing a transfer from one client to another,
    you could name the first client "sender" and the second client "receiver".
 6. By convention, scripts that are useful in many tests should be stored in this directory:
-   regresssion_tests\_common_logs   
+   `regresssion_tests\_common_logs`
    
 ## Configuring Delegates for a Test
 --------------------------------
@@ -171,7 +173,7 @@ and should have at most 5 accounts (scanning time increases as the number of acc
 To make the tests run faster and also to ensure repeatability of timestamps in the test, the tests 
 are generally written to use simulated time instead of actual time. The simulated time system is 
 less than perfect at the moment when creating a multiple client test, because it can be tricky to 
-get the clients properly syncrhonized. 
+get the clients properly synchronized. 
 
 Simulated time is first initialized by the `debug_start_simulated_time` 
 command, then then advanced by using `debug_advance_time` commands. Time 
@@ -195,7 +197,7 @@ more than one or two blocks. An example of such a test is transfer_test.  It use
    
 ## Common Scripts Needed for a Test
 --------------------------------
-The directory regression_tests\_common_logs contains a number of re-usable scripts, and several of 
+The directory `regression_tests\_common_logs` contains a number of re-usable scripts, and several of 
 these scripts will be needed by most tests. Below is a short summary of the purpose of some of these 
 scripts: 
 
