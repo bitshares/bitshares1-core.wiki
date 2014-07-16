@@ -9,7 +9,7 @@ Welcome to the BitShares Toolkit wiki!
 * All you need to know ... about BitShares X
 * [All you need to know ... about Voting in DPOS](https://github.com/BitShares/bitshares_toolkit/wiki/AYNTK_Voting)
 * ~~[All you need to know ... about TITAN](http://wiki.bitshares.org/index.php/TITAN)~~
-* [All you need to know ... about AngelShares](https://github.com/BitShares/bitshares_toolkit/wiki/AYNTK_AngelShares)
+* ~~[All you need to know ... about AngelShares](http://wiki.bitshares.org/index.php/BitShares_AGS)~~
 * All you need to know ... about the BitShares Blockchain protocol
 * All you need to know ... about BitAssets and trading
 * All you need to know ... about the fees and costs in the BitShares ecosystem
