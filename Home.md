@@ -7,7 +7,7 @@ Welcome to the BitShares Toolkit wiki!
 * [Wallets, accounts, owners & active keys - The differences between Bitcoin and BitShares](https://github.com/BitShares/bitshares_toolkit/wiki/Wallets,-accounts,-owner-&-active-keys,-addresses---The-differences-between-Bitcoin-and-Bitshares)
 * All you need to know ... about BitShares XT
 * All you need to know ... about BitShares X
-* [All you need to know ... about Voting in DPOS](https://github.com/BitShares/bitshares_toolkit/wiki/AYNTK_Voting)
+* ~~[All you need to know ... about Voting in DPOS](http://wiki.bitshares.org/index.php/DPOS_or_Delegated_Proof_of_Stake)~~
 * ~~[All you need to know ... about TITAN](http://wiki.bitshares.org/index.php/TITAN)~~
 * ~~[All you need to know ... about AngelShares](http://wiki.bitshares.org/index.php/BitShares_AGS)~~
 * All you need to know ... about the BitShares Blockchain protocol
