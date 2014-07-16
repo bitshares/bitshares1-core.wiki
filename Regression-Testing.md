@@ -130,8 +130,13 @@ To create a regression test, you need to perform the following steps:
    by running `wallet_tests.exe --t make_test_genesis_block`. 
 3. To record a test log session with  one or more clients, you can run these batch scripts: 
    `client0.bat`, `client1.bat`, `client2.bat`.
-   These scripts will spawn clients that just run locally and connect to each other. They store
-   their datadirs in `bitshares_toolkit\regression_tests\_new_test`, so be sure you delete this directory before you commit.
+   These scripts will spawn clients that just run locally and connect to each other as an isolated
+   network. They store their datadirs in `bitshares_toolkit\regression_tests\_new_test`, so be sure
+   you delete this directory before you commit.
+   You can execute an input-log script directly from the CLI so that you don't have to manually
+   type all the commands of commonly used setup scripts. For example, to create a wallet, you
+   can type:
+   `execute_script regression_tests\_common_logs\create_and_unlock_wallet.log`
 4. Generally, you should type "quit" as the last line in your script to avoid the test
    stopping at a command prompt and prompting for console input after the script finishes.
    However, you may want to temporarily remove the quit from a test when you'd like to
@@ -215,7 +220,7 @@ scripts:
 
 ```
 initialize_simulated_time.log: initializes a client to use simulated time instead of actual wall-time. 
-create_and_unlock_wallet: these creates a wallet named default in the client. Most all clients will need this script.
-import_delegate_keys: imports all delegate keys into a client
+create_and_unlock_wallet: this creates a wallet named default in the client. Most all clients will need this script.
+import_delegate_keys: imports all delegate keys into a client. Delegates are the block producers, so you must have at least one client that imports delegate keys if you need to test any operations that involve block creation.
 advance_5_blocks: advances simulated time for 5 blocks. This script is intended for use by a block-maker client.
 ```
