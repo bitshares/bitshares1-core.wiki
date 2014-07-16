@@ -133,21 +133,21 @@ To create a regression test, you need to perform the following steps:
    These scripts will spawn clients that just run locally and connect to each other as an isolated
    network. They store their datadirs in `bitshares_toolkit\regression_tests\_new_test`, so be sure
    you delete this directory before you commit.
-   You can execute an input-log script directly from the CLI so that you don't have to manually
+4. You can execute an input-log script directly from the CLI so that you don't have to manually
    type all the commands of commonly used setup scripts. For example, to create a wallet, you
    can type:
    `execute_script regression_tests\_common_logs\create_and_unlock_wallet.log`
-4. Generally, you should type "quit" as the last line in your script to avoid the test
+5. Generally, you should type "quit" as the last line in your script to avoid the test
    stopping at a command prompt and prompting for console input after the script finishes.
    However, you may want to temporarily remove the quit from a test when you'd like to
    type commands to a client after it's finished executing the script to check the client's
    status, just don't forget to add the quit back to the script afterwards.
-5. Create a test.config in your test directory that specifies on each line the
+6. Create a test.config in your test directory that specifies on each line the
    command-line arguments for a single client. The first parameter on the line
    should be used to name each client. Try to use useful client names when possible.
    For example, if your test is performing a transfer from one client to another,
    you could name the first client "sender" and the second client "receiver".
-6. By convention, scripts that are useful in many tests should be stored in this directory:
+7. By convention, scripts that are useful in many tests should be stored in this directory:
    `regresssion_tests\_common_logs`
    
 ## Configuring Delegates for a Test
