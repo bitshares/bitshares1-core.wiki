@@ -1,4 +1,6 @@
-Welcome to the bitshares_toolkit wiki!
+Welcome to the BitShares Toolkit wiki!
+
+**This wiki should contain only technical information pertaining to development and usage of the BitShares Toolkit. All other BitShares information should go on http://wiki.bitshares.org/index.php/Main_Page.** (Migration in progress.)
 
 ### BitShares General
 * [Why use BitShares over any other CryptoCurrency?](https://github.com/BitShares/bitshares_toolkit/wiki/WhyBitShares)
