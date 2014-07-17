@@ -25,6 +25,7 @@ Welcome to the BitShares Toolkit wiki!
 * [Initial delegate setup guide](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-initial-delegate-setup)
 * [Registering an account/name and becoming a delegate](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates)
 * [Voting for delegates](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Voting-For-Delegates)
+* [[Importing Keyhotee Founder Names from Genesis]]
 * [[DAC Launch Checklist]]
 
 ### BitShares Commands
