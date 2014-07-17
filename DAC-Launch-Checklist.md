@@ -1,18 +1,18 @@
 ### config.hpp  parameters
 Go through all parameters, including but not limited to:
-* BTS_BLOCKCHAIN_VERSION
-* BTS_NETWORK_DEFAULT_P2P_PORT
+* Change `BTS_BLOCKCHAIN_VERSION`
+* Change `BTS_NETWORK_DEFAULT_P2P_PORT`
 * check fees are reasonable on all operations
 * address_prefix
 
 ## genesis block 
 * See [[Creating a New Genesis State]]
-* Update genesis block timestamp
+* Update timestamp
 * Initial delegates
 * Initial Market Assets
 
 ## code changes
-Decrease logging verbosity
+Decrease logging verbosity in client.cpp
 Update constants in various CMakeLists.txt files
 
 ## Qt wallet changes
