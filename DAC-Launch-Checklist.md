@@ -29,8 +29,8 @@ Go through all parameters, including but not limited to:
 ## Qt Wallet
 
 ***
-* Check the xts prefix in qt_wallet CMakeFiles.txt
-* QCoreApplication::setOrganizationName( "BitShares" );
-* QCoreApplication::setOrganizationDomain( "bitshares.org" );
+* Check the address prefix in `qt_wallet` `CMakeFiles.txt`
+* `QCoreApplication::setOrganizationName( "BitShares" );`
+* `QCoreApplication::setOrganizationDomain( "bitshares.org" );`
 
 
