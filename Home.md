@@ -17,6 +17,14 @@ Welcome to the BitShares Toolkit wiki!
 * [[BitShares XT Login]]
 * [[XTS URLs]]
 
+### DPOS Blockchain Guides
+
+* [Pre-launch setup (genesis block and seed nodes)](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-pre-launch-setup.md)
+* [Initial delegate setup guide](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-initial-delegate-setup)
+* [Registering an account/name and becoming a delegate](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates)
+* [Voting for delegates](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Voting-For-Delegates)
+* [[DAC Launch Checklist]]
+
 ### BitShares Commands
 
 * [General](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-General)
@@ -24,13 +32,6 @@ Welcome to the BitShares Toolkit wiki!
 * [Wallet](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Wallet)
 * [Blockchain](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Blockchain)
 * [Network](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Network)
-
-### DPOS Blockchain Guides
-
-* [Pre-launch setup (genesis block and seed nodes)](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-pre-launch-setup.md)
-* [Initial delegate setup guide](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-initial-delegate-setup)
-* [Registering an account/name and becoming a delegate](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates)
-* [Voting for delegates](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Voting-For-Delegates)
 
 ### BitShares DNS
 
