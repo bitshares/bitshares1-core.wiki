@@ -1,3 +1,7 @@
+## BitShares Toolkit
+
+***
+
 ### `config.hpp`
 Go through all parameters, including but not limited to:
 * Change `BTS_BLOCKCHAIN_VERSION`
@@ -6,21 +10,27 @@ Go through all parameters, including but not limited to:
 * base asset symbol, name, description
 * address prefix
 
-## `genesis.json`
+### `genesis.json`
 * See [[Creating a New Genesis State]]
 * Update timestamp
 * Initial delegates
 * Initial Market Assets
 
-## `client.cpp`
+### `client.cpp`
 * Decrease logging verbosity
 
-## Build Environment
+### Build Environment
 * Update constants in various `CMakeLists.txt` files
 
-## Qt wallet changes
-QCoreApplication::setOrganizationName( "BitShares" );
-QCoreApplication::setOrganizationDomain( "bitshares.org" );
+### Testing
+* Run and fix all unit tests
+  * You should only have to modify strings related to something you changed above
 
-## update unit tests so they pass - you should only have to modify strings related to something you changed above
+## Qt Wallet
+
+***
+
+* QCoreApplication::setOrganizationName( "BitShares" );
+* QCoreApplication::setOrganizationDomain( "bitshares.org" );
+
 
