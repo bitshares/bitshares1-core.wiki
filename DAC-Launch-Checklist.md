@@ -6,9 +6,10 @@ Go through all parameters, including but not limited to:
 * address_prefix
 
 ## genesis block 
-Update genesis block timestamp
-Initial delegates
-Initial Market Assets
+* See [[Creating a New Genesis State]]
+* Update genesis block timestamp
+* Initial delegates
+* Initial Market Assets
 
 ## code changes
 Decrease logging verbosity
