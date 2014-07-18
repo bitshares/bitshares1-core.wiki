@@ -27,7 +27,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 
 ### User Guides
 
-* [Pre-launch setup (genesis block and seed nodes)](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-pre-launch-setup.md)
+* [[DPOS pre launch setup]]
 * [Initial delegate setup guide](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-initial-delegate-setup)
 * [Registering an account/name and becoming a delegate](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates)
 * [Voting for delegates](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Voting-For-Delegates)
