@@ -1,5 +1,3 @@
-### Overview of client startup
-
 ```
 client::create_cli(input_log)
   cli = new cli
