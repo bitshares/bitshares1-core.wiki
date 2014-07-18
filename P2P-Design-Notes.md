@@ -1,4 +1,4 @@
-# Pseudocode for Peer-to-Peer Network
+### Pseudocode for Peer-to-Peer Network
 
 ```
 class client : public node_delegate
