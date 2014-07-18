@@ -6,6 +6,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Dev Tests]]
 * [[Regression Testing]]
 * [[Manual Testing]]
+* [[Bitcoin Wallet Import Tests]]
 
 ### Architecture
 * [[DPOS Fork]]
