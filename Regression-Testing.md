@@ -1,5 +1,3 @@
-# Regression Testing
-
 The regression testing system allows the recording and playback of command-line
 interface (CLI-based) tests. These tests are aimed at detecting regressions in
 bitshares clients at the functional level. 
