@@ -23,12 +23,8 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Overview of client startup]]
 * [[Network]]
 * [[P2P Design Notes]]
-
-### Migrated from `docs/` (mostly out of date!)
-
 * [[Delegate Registration]]
 * [[Delegated Proof of Stake]]
-* [[Registering Names]]
 
 ### User Guides
 
