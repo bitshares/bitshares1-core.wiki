@@ -2,7 +2,9 @@ Welcome to the BitShares Toolkit wiki!
 
 **This wiki should contain only technical information pertaining to development and usage of the BitShares Toolkit. All other BitShares information should go on http://wiki.bitshares.org/index.php/Main_Page.** (Migration in progress.)
 
-**[[Development Process]]**
+### Development
+* [[Version Control]]
+* [[Regression Testing]]
 
 ### BitShares General
 * ~~[Why use BitShares over any other CryptoCurrency?](http://wiki.bitshares.org/index.php/Why_choose_Bitshares%3F)~~
@@ -54,7 +56,7 @@ Welcome to the BitShares Toolkit wiki!
 * [[Network]]
 * [[P2P Design Notes]]
 * [[Registering Names]]
-* [[Regression Testing]]
+
 * [[Design of RPC API methods]]
 * [[Verification Algorithm]]
 * [[BitShares Wallet High Level Specification]]
