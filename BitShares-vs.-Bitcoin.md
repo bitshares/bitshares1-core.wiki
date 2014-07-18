@@ -1,6 +1,4 @@
-## Unfinished
-
-### Wallets, accounts & active keys, addresses - The differences between Bitcoin and Bitshares
+## Wallets, accounts & active keys, addresses
 
 #### Bitcoin
 
