@@ -9,7 +9,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 
 ### Features
 
-* [Wallets, accounts, owners & active keys - The differences between Bitcoin and BitShares](https://github.com/BitShares/bitshares_toolkit/wiki/Wallets,-accounts,-owner-&-active-keys,-addresses---The-differences-between-Bitcoin-and-Bitshares)
+* [[BitShares vs. Bitcoin]]
 * [[BitShares XT Login]]
 * [[XTS URLs]]
 
