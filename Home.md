@@ -3,6 +3,13 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 ### Development
 * [[Version Control]]
 * [[Regression Testing]]
+* [[DPOS Manual Testing]]
+
+### Design
+* [[DPOS Fork]]
+* [[Design of RPC API methods]]
+* [[Verification Algorithm]]
+* [[BitShares Wallet High Level Specification]]
 
 ### BitShares General
 * ~~[Why use BitShares over any other CryptoCurrency?](http://wiki.bitshares.org/index.php/Why_choose_Bitshares%3F)~~
@@ -48,11 +55,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Overview of client startup]]
 * [[Delegate Registration]]
 * [[Delegated Proof of Stake]]
-* [[DPOS Fork]]
-* [[DPOS Manual Testing]]
+
 * [[Network]]
 * [[P2P Design Notes]]
 * [[Registering Names]]
-* [[Design of RPC API methods]]
-* [[Verification Algorithm]]
-* [[BitShares Wallet High Level Specification]]
