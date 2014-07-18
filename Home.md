@@ -8,6 +8,12 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Manual Testing]]
 * [[Bitcoin Wallet Import Tests]]
 
+### Features
+
+* [Wallets, accounts, owners & active keys - The differences between Bitcoin and BitShares](https://github.com/BitShares/bitshares_toolkit/wiki/Wallets,-accounts,-owner-&-active-keys,-addresses---The-differences-between-Bitcoin-and-Bitshares)
+* [[BitShares XT Login]]
+* [[XTS URLs]]
+
 ### Architecture
 * [[DPOS Fork]]
 * [[Design of RPC API methods]]
@@ -18,16 +24,24 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Network]]
 * [[P2P Design Notes]]
 
-
 ### Migrated from `docs/` (mostly out of date!)
 
 * [[Delegate Registration]]
 * [[Delegated Proof of Stake]]
 * [[Registering Names]]
 
+### User Guides
+
+* [Pre-launch setup (genesis block and seed nodes)](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-pre-launch-setup.md)
+* [Initial delegate setup guide](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-initial-delegate-setup)
+* [Registering an account/name and becoming a delegate](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates)
+* [Voting for delegates](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Voting-For-Delegates)
+* [[Importing Keyhotee Founder Names from Genesis]]
+* [[DAC Launch Checklist]]
+
 ### BitShares General
-* ~~[Why use BitShares over any other CryptoCurrency?](http://wiki.bitshares.org/index.php/Why_choose_Bitshares%3F)~~
-* [Wallets, accounts, owners & active keys - The differences between Bitcoin and BitShares](https://github.com/BitShares/bitshares_toolkit/wiki/Wallets,-accounts,-owner-&-active-keys,-addresses---The-differences-between-Bitcoin-and-Bitshares)
+
+
 * All you need to know ... about BitShares XT
 * All you need to know ... about BitShares X
 * ~~[All you need to know ... about Voting in DPOS](http://wiki.bitshares.org/index.php/DPOS_or_Delegated_Proof_of_Stake)~~
@@ -37,17 +51,6 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * All you need to know ... about BitAssets and trading
 * All you need to know ... about the fees and costs in the BitShares ecosystem
 * All you need to know ... about Delegates
-* [[BitShares XT Login]]
-* [[XTS URLs]]
-
-### DPOS Blockchain Guides
-
-* [Pre-launch setup (genesis block and seed nodes)](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-pre-launch-setup.md)
-* [Initial delegate setup guide](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-initial-delegate-setup)
-* [Registering an account/name and becoming a delegate](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Registering-Names-And-Delegates)
-* [Voting for delegates](https://github.com/BitShares/bitshares_toolkit/wiki/DPOS-Voting-For-Delegates)
-* [[Importing Keyhotee Founder Names from Genesis]]
-* [[DAC Launch Checklist]]
 
 ### API
 
