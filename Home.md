@@ -2,14 +2,26 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 
 ### Development
 * [[Version Control]]
+* [Coding Standards](https://github.com/BitShares/bitshares_toolkit/blob/master/CODING_STANDARDS.md)
 * [[Regression Testing]]
 * [[DPOS Manual Testing]]
 
-### Design
+### Architecture
 * [[DPOS Fork]]
 * [[Design of RPC API methods]]
 * [[Verification Algorithm]]
 * [[BitShares Wallet High Level Specification]]
+* [[Blockchain Library]]
+* [[Overview of client startup]]
+* [[Network]]
+* [[P2P Design Notes]]
+
+
+### Migrated from `docs/` (mostly out of date!)
+
+* [[Delegate Registration]]
+* [[Delegated Proof of Stake]]
+* [[Registering Names]]
 
 ### BitShares General
 * ~~[Why use BitShares over any other CryptoCurrency?](http://wiki.bitshares.org/index.php/Why_choose_Bitshares%3F)~~
@@ -35,7 +47,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Importing Keyhotee Founder Names from Genesis]]
 * [[DAC Launch Checklist]]
 
-### BitShares Commands
+### API
 
 * [General](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-General)
 * [Bitcoin compatibility] (https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-Bitcoin-compatibility)
@@ -49,13 +61,3 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [.p2p RPC interface specification](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-RPC-interface-specification)
 * [.p2p valid names and values](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-valid-names-and-values)
 * [.p2p validation rules](https://github.com/BitShares/bitshares_toolkit/wiki/DNS-.p2p-validation-rules)
-
-### Migrated from `docs/` (mostly out of date!)
-* [[Blockchain Library]]
-* [[Overview of client startup]]
-* [[Delegate Registration]]
-* [[Delegated Proof of Stake]]
-
-* [[Network]]
-* [[P2P Design Notes]]
-* [[Registering Names]]
