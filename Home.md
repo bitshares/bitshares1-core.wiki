@@ -49,12 +49,10 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Delegate Registration]]
 * [[Delegated Proof of Stake]]
 * [[DPOS Fork]]
-* [[Launching a DPOS blockchain]]
 * [[DPOS Manual Testing]]
 * [[Network]]
 * [[P2P Design Notes]]
 * [[Registering Names]]
-
 * [[Design of RPC API methods]]
 * [[Verification Algorithm]]
 * [[BitShares Wallet High Level Specification]]
