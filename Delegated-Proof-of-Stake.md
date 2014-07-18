@@ -1,4 +1,3 @@
-# Delegated Proof of Stake
 Documents assumptions, algorithms, and details of DPOS Implementation
 
 Delegated Proof of Stake (DPOS) is a process by which shareholders can exersize their influence over the generation of blocks by contributing to the selection of delegates.  Delegates have one role: produce blocks at the scheduled time and include as many valid transactions as possible.
