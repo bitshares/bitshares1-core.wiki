@@ -1,5 +1,3 @@
-# DPOS Manual Testing
-
 In this test we will start two clients from, import the private key from one of the initial delegates into one client, and then send funds from one client to another client.
 
 The genesis block is hard-coded into the clients, so all clients start up knowing the initial state.  To access your balance you must first import a key from the genesis block.
