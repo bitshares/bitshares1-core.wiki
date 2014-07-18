@@ -1,5 +1,4 @@
-# Delegate Registration
-Registering names and block generation delegates in a bitshares blockchain
+Registering names and block generation delegates in a BitShares blockchain
 
 ## Delegate RPC commands
 
