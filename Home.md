@@ -39,19 +39,6 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Importing Keyhotee Founder Names from Genesis]]
 * [[DAC Launch Checklist]]
 
-### BitShares General
-
-
-* All you need to know ... about BitShares XT
-* All you need to know ... about BitShares X
-* ~~[All you need to know ... about Voting in DPOS](http://wiki.bitshares.org/index.php/DPOS_or_Delegated_Proof_of_Stake)~~
-* ~~[All you need to know ... about TITAN](http://wiki.bitshares.org/index.php/TITAN)~~
-* ~~[All you need to know ... about AngelShares](http://wiki.bitshares.org/index.php/BitShares_AGS)~~
-* All you need to know ... about the BitShares Blockchain protocol
-* All you need to know ... about BitAssets and trading
-* All you need to know ... about the fees and costs in the BitShares ecosystem
-* All you need to know ... about Delegates
-
 ### API
 
 * [General](https://github.com/BitShares/bitshares_toolkit/wiki/Bitshares-commands:-General)
