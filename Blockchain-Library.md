@@ -1,4 +1,3 @@
-# Blockchain Library
 Provides abstraction for dealing with TaPOS blockchains.
 
   The blockchain library provides an abstraction for implementing your own custom DACs build on top of
