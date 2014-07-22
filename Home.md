@@ -21,6 +21,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 ### Features
 
 * [[BitShares vs. Bitcoin]]
+* [[Subaccounts]]
 * [[BitShares XT Login]]
 * [[XTS URLs]]
 
