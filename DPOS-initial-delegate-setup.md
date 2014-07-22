@@ -98,3 +98,5 @@ network_set_advanced_node_parameters {"desired_number_of_connections":50, "maxim
 ```
 
 This will maximize your connectivity.
+
+Tips: https://bitsharestalk.org/index.php?topic=5299.msg70321#msg70321
