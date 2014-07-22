@@ -94,7 +94,7 @@ If you run: `blockchain_list_delegates` you will see the 200 registered delegate
 
 #### Connectivity
 ```
-network_set_advanced_node_parameters {"desired_number_of_connections":50, "maximum_number_of_connections":200}
+network_set_advanced_node_parameters {"desired_number_of_connections":100, "maximum_number_of_connections":200}
 ```
 
 This will maximize your connectivity.
