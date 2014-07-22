@@ -1,5 +1,7 @@
 ## Wallets, accounts & active keys, addresses
 
+https://bitsharestalk.org/index.php?topic=5823.msg78784#msg78784
+
 #### Bitcoin
 
 In Bitcoin, each wallet has multiple accounts, which are simply groups of public keys. Accounts are purely client-side and are for accounting purposes, most users never see the notion of an "account"
