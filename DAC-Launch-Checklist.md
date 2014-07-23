@@ -26,6 +26,9 @@ Go through all parameters, including but not limited to:
 * Run and fix all unit tests
   * You should only have to modify strings related to something you changed above
 
+## Web Wallet
+* Remove 'Test Network' string from login page
+
 ## Qt Wallet
 
 ***
