@@ -40,6 +40,8 @@ The server receives the page request, and calls ``wallet_login_finish`` on its B
 
 The server now holds ``CA``, the client's public account key, has a username for the client, and shares secret key ``S`` with the client.
 
+*IMPORTANT:* Like all data coming from a client, the username is not verified, and should not be trusted implicitly. It may belong to another account on the blockchain, or it may not be registered at all. The account which holds the public key which logged in may be registered with a different name. The name which comes on the query string should be viewed as a request from the client to be called by that name, but it has no guarantee of uniqueness, authenticity or validity.
+
 ## The Math
 Like the rest of the cryptography used in blockchain technology, the BitShares Login protocol is implemented using the Elliptic Curve Digital Signature Algorithm ([ECDSA](https://en.wikipedia.org/wiki/Elliptic_Curve_DSA)), with Elliptic Curve Diffie Hellman ([ECDH](https://en.wikipedia.org/wiki/EdDSA)) for symmetric key exchange.
 
