@@ -21,6 +21,7 @@ Go through all parameters, including but not limited to:
 
 ### Build Environment
 * Update constants in various `CMakeLists.txt` files
+  * Update genesis file in `libraries/blockchain/CMakeLists.txt`
 
 ### Testing
 * Run and fix all unit tests
