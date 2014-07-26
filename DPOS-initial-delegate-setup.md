@@ -1,3 +1,5 @@
+**NOTE: Wallets with delegate block production enabled will NOT scan ANY transactions by default.**
+
 This guide is for coming online as an initial delegate for the XT dry run test network. It assumes you are using a UNIX-based system.
 
 #### Download and build the client.
