@@ -7,8 +7,8 @@ The URL types currently supported are documented below. Unformatted text is to b
 * Add new contact with name
  * xts:_name_:_XTSaccountkey_
 * Request Payment
- * xts:_name_/pay?amount=0.0&asset=USD&memo=data   (registered accounts)
- * xts:_name_:_XTSaccountkey_/pay?amount=0.0&asset=USD&memo=data  (unregistered accounts)
+ * xts:_name_/transfer/[amount/0.0/][memo/memo text/]   (registered accounts)
+ * xts:_name_:_XTSaccountkey_/pay?amount=0.0&asset=USD&memo=data  (unregistered accounts) (Not Yet Implemented)
 * Vote for delegate
  * xts:_delegate-name_/{approve|disapprove}
 * Go to block
