@@ -2,7 +2,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 
 ### Development
 * [[Version Control]]
-* [Coding Standards](https://github.com/BitShares/bitshares_toolkit/blob/master/CODING_STANDARDS.md)
+* [Coding Conventions](https://github.com/BitShares/bitshares_toolkit/blob/master/CODING_STANDARDS.md)
 * [[Dev Tests]]
 * [[Regression Testing]]
 * [[Manual Testing]]
