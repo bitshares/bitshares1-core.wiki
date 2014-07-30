@@ -9,6 +9,7 @@ The URL types currently supported are documented below. Unformatted text is to b
 * Request Payment
  * xts:_name_/transfer/[amount/_amount_/]\[memo/_memo text_/]\[from/_sender name_/]\[asset/_asset name_]   (registered accounts)
  * xts:_name_:_XTSaccountkey_/transfer/[amount/_amount_/]\[memo/_memo text_/]\[from/_sender name_/]\[asset/_asset name_]  (unregistered accounts) (Not Yet Implemented)
+ * The ordering of the amount, memo, from and asset fields is unimportant.
 * Vote for delegate
  * xts:_delegate-name_/{approve|disapprove}
 * Go to block
