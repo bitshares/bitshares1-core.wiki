@@ -1,4 +1,4 @@
-**NOTE:** The latest code runs out of file descriptors on multi-client tests on OSX due to the number of databases we are using. You will need to increase your process file descriptor limit to get the tests to pass.
+**Note: The latest code runs out of file descriptors on multi-client tests on OSX due to the number of databases we are using. You will need to increase your process file descriptor limit to get the tests to pass.**
 
 The regression testing system allows the recording and playback of command-line
 interface (CLI-based) tests. These tests are aimed at detecting regressions in
