@@ -17,6 +17,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[DAC Launch Checklist]]
 * [[Wallet Backup]]
 * [[Claim Keyhotee Founder Funds]]
+* [[Using Chain Servers]]
 
 ### Features
 
