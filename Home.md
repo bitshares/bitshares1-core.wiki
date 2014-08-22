@@ -5,6 +5,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [Coding Conventions](https://github.com/BitShares/bitshares_toolkit/blob/master/CODING_STANDARDS.md)
 * [[Dev Tests]]
 * [[Regression Testing]]
+* [[Regression Testing - status]]
 * [[Manual Testing]]
 
 ### User Guides
