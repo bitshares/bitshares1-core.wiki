@@ -5,11 +5,9 @@ A future release of BitShares X will include a set of seed servers, which will a
 
 To sync from this chain server, first locate your `config.json` file. This file will be located in the BitShares X data directory, which is placed in these locations by default:
 
-Windows: `%APPDATA%/BitShares X` (Try going to Start->Run and opening %APPDATA%, then open the BitShares X folder)
-
-Mac: `~/Library/Application Support/BitShares X` (Open a Finder window and press Command-Shift-G, then paste in the path)
-
-Linux: `~/.BitSharesX`
+ - Windows: `%APPDATA%/BitShares X` (Try going to Start->Run and opening %APPDATA%, then open the BitShares X folder)
+ - Mac: `~/Library/Application Support/BitShares X` (Open a Finder window and press Command-Shift-G, then paste in the path)
+ - Linux: `~/.BitSharesX`
 
 In this folder, find the config.json file and open it with your preferred text editor (Mac users may use TextEdit and Windows users may use Notepad). In this file, find the `chain_servers` list, which is located by default immediately after the `default_peers` list. If you do not see `chain_servers` in your `config.json`, your `config.json` was created by an old version of BitShares X. Delete `config.json` and restart your client, then open it again. If there is still not a `chain_servers` section, update your BitShares X client.
 
