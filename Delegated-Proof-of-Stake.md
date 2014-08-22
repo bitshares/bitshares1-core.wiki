@@ -63,7 +63,7 @@ When generating a transaction the wallet must pick who to take votes from by sel
 
 ## Delegate Scoring
 
-When scoring a delegate a client attempts to guage their performance based upon their own observation of the network.  This performance will measure the following statistics
+When scoring a delegate a client attempts to gauge their performance based upon their own observation of the network.  This performance will measure the following statistics
 
 1. total blocks produced - total blocks produced and signed by this delegate
 2. total blocks missed - if a delegate was scheduled to produce a block and the block was not produced and included in the chain,
