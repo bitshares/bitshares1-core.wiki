@@ -618,10 +618,10 @@
 |
 |
 |-
-|colspan="3"|'''wallet_get_info'''
+|colspan="3"|'''wallet_get_setting'''
 |-
 |
-|wallet_get_info
+|wallet_get_setting
 |
 |-
 |colspan="3"|'''wallet_get_transaction'''
