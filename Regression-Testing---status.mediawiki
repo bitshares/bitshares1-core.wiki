@@ -21,7 +21,7 @@
 | colspan="3" | '''blockchain_export_fork_graph'''
 |-
 |
-| no test
+| blockchain_export_fork_graph
 |
 |-
 | colspan="3" | '''blockchain_get_account'''
@@ -81,7 +81,7 @@
 | colspan="3" | '''blockchain_get_feeds_from_delegate'''
 |-
 |
-| no test
+| wallet_publish_price_feed
 |
 |-
 | colspan="3" | '''blockchain_get_info'''
@@ -99,7 +99,7 @@
 | colspan="3" | '''blockchain_get_security_state'''
 |-
 |
-| no test
+| blockchain_get_security_state
 |
 |-
 | colspan="3" | '''blockchain_get_transaction'''
@@ -111,7 +111,7 @@
 | colspan="3" | '''blockchain_is_synced'''
 |-
 |
-| no test
+| blockchain_is_synced
 |
 |-
 | colspan="3" | '''blockchain_list_accounts'''
@@ -129,7 +129,7 @@
 | colspan="3" | '''blockchain_list_assets'''
 |-
 |
-| no test
+| blockchain_markets
 |
 |-
 | colspan="3" | '''blockchain_list_blocks'''
@@ -183,13 +183,13 @@
 | colspan="3" | '''blockchain_market_list_asks'''
 |-
 |
-| no test
+| blockchain_markets
 |
 |-
 | colspan="3" | '''blockchain_market_list_bids'''
 |-
 |
-| no test
+| blockchain_markets
 |
 |-
 | colspan="3" | '''blockchain_market_list_covers'''
@@ -207,7 +207,7 @@
 | colspan="3" | '''blockchain_market_order_book'''
 |-
 |
-| no test
+| blockchain_markets
 |
 |-
 | colspan="3" | '''blockchain_market_order_history'''
@@ -225,7 +225,7 @@
 | colspan="3" | '''blockchain_market_status'''
 |-
 |
-| no test
+| blockchain_markets
 |
 |-
 | colspan="3" | '''debug_advance_time'''
@@ -459,19 +459,19 @@
 | colspan="3" | '''wallet_account_balance'''
 |-
 |
-| no test
+| wallet_account_balance
 |
 |-
 | colspan="3" | '''wallet_account_create'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_account_list_public_keys'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_account_register'''
@@ -483,7 +483,7 @@
 | colspan="3" | '''wallet_account_rename'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_account_set_approval'''
@@ -495,13 +495,13 @@
 | colspan="3" | '''wallet_account_set_favorite'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_account_transaction_history'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_account_update_active_key'''
@@ -513,7 +513,7 @@
 | colspan="3" | '''wallet_account_update_private_data'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_account_update_registration'''
@@ -531,49 +531,49 @@
 | colspan="3" | '''wallet_add_contact_account'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_asset_create'''
 |-
 |
-| no test
+| wallet_asset
 |
 |-
 | colspan="3" | '''wallet_asset_issue'''
 |-
 |
-| no test
+| wallet_asset
 |
 |-
 | colspan="3" | '''wallet_backup_create'''
 |-
 |
-| no test
+| wallet_backup
 |
 |-
 | colspan="3" | '''wallet_backup_restore'''
 |-
 |
-| no test
+| wallet_backup
 |
 |-
 | colspan="3" | '''wallet_change_passphrase'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_close'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_create'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_delegate_set_block_production'''
@@ -609,7 +609,7 @@
 | colspan="3" | '''wallet_get_name'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_get_pending_transaction_errors'''
@@ -669,25 +669,25 @@
 | colspan="3" | '''wallet_list'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_list_accounts'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_list_favorite_accounts'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_list_my_accounts'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_list_unregistered_accounts'''
@@ -699,7 +699,11 @@
 | colspan="3" | '''wallet_lock'''
 |-
 |
-| no test
+| simple_wallet_commands
+|
+|-
+|
+| wallet_relock
 |
 |-
 | colspan="3" | '''wallet_login_finish'''
@@ -717,8 +721,8 @@
 | colspan="3" | '''wallet_market_cancel_order'''
 |-
 |
-| no test
-|
+| wallet_market_cancel_order
+| _failing
 |-
 | colspan="3" | '''wallet_market_cover'''
 |-
@@ -729,7 +733,7 @@
 | colspan="3" | '''wallet_market_order_list'''
 |-
 |
-| no test
+| bclockchain_markets
 |
 |-
 | colspan="3" | '''wallet_market_submit_ask'''
@@ -747,8 +751,8 @@
 | colspan="3" | '''wallet_market_submit_short'''
 |-
 |
-| no test
-|
+| wallet_market_submit_short
+| _failing
 |-
 | colspan="3" | '''wallet_open'''
 |-
@@ -777,7 +781,7 @@
 | colspan="3" | '''wallet_remove_contact_account'''
 |-
 |
-| no test
+| simple_wallet_commands
 |
 |-
 | colspan="3" | '''wallet_rescan_blockchain'''
@@ -795,7 +799,7 @@
 | colspan="3" | '''wallet_set_setting'''
 |-
 |
-| no test
+| wallet_get_setting
 |
 |-
 | colspan="3" | '''wallet_set_transaction_fee'''
@@ -849,6 +853,6 @@
 | colspan="3" | '''wallet_unlock'''
 |-
 |
-| no test
+| wallet_relock
 |
 |}
