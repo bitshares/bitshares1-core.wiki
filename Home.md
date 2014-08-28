@@ -19,6 +19,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Wallet Backup]]
 * [[Claim Keyhotee Founder Funds]]
 * [[Using Chain Servers]]
+* [[Delegate Watchdog]]
 
 ### Features
 
