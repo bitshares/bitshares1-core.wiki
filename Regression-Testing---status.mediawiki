@@ -805,7 +805,7 @@
 | colspan="3" | '''wallet_set_transaction_fee'''
 |-
 |
-| no test
+| wallet_set_transaction_fee
 |
 |-
 | colspan="3" | '''wallet_set_transaction_scanning'''
