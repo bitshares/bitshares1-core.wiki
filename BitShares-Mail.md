@@ -17,5 +17,8 @@ To delete mail in the archive:
 `mail_remove_message <ID>`
 This permanently deletes the message from the local archive. The message may still be on mail servers.
 
+To see a complete listing of mail calls and their documentation:
+`help mail` or `mail?`
+
 ### Mail Server Calls
 The `mail_fetch_inventory`, `mail_fetch_message` and `mail_store_message` calls are only valid on mail servers. These calls are not intended to be used by humans, and can safely be ignored.
