@@ -20,6 +20,7 @@ Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical
 * [[Claim Keyhotee Founder Funds]]
 * [[Using Chain Servers]]
 * [[Delegate Watchdog]]
+* [[BitShares Mail]]
 
 ### Features
 
