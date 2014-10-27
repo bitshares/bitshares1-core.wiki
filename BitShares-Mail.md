@@ -3,6 +3,10 @@ The BitShares Toolkit supplies a mail subsystem, which supports basic encrypted 
 All BitShares Mail messages are encrypted, and the server sees only an encrypted blob and a recipient address. The recipient address is the owner address of the intended recipient's account on the blockchain. This means that recipients are identified by the mail, but the content of the message is unknown. In particular, the mail server (or an eavesdropper) does not know whether the mail is an email or transaction notification. The only information given by an encrypted message is the recipient address.
 
 ## Using BitShares Mail
+To set your mail servers:
+`wallet_set_preferred_mail_servers <account name> <list of server accounts> [paying account]`
+Sets `account name`'s preferred mail servers to the ones managed by the accounts in `list of server accounts`. Each account in `list of server accounts` should have published a `mail_server_endpoint` field in their public data formatted as `IPv4 address:port number` which is the endpoint of a JSON-RPC server with the mail server enabled. If any account in `list of server accounts` has not published this field, `wallet_set_preferred_mail_servers` will return an error stating which one has not published his field. Presently, the default mail server on BitShares X is `nathanhourt.com`.
+
 To send mail:
 `mail_send <from account name> <to account name> <subject> <body> [in-reply-to ID]`
 This returns a temporary message ID which identifies the message as it proceeds through the sending process. To see the status of outgoing messages in processing, use `mail_get_processing_messages`. If a message has failed to send, use `mail_get_message <ID>` to see why the message failed. To retry sending a message, use `mail_retry_send <ID>`.
