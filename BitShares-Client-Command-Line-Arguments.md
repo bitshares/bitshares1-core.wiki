@@ -55,6 +55,8 @@ integer
 Set to false to reject incoming p2p connections and only establish outbound connections.
 ##### Value Type:
 boolean
+##### Default Value:
+true
 
 ***
 #####`--upnp`
