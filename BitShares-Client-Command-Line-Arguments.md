@@ -3,7 +3,7 @@ These flags can be passed to the BitShares client when it is executed.
 ***
 #####`--help`
 ##### Description: 
-Display this help message and exit.
+Display the help message and exit.
 ##### Value Type:
 none
 
