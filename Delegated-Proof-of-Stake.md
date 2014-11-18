@@ -1,8 +1,8 @@
 Documents assumptions, algorithms, and details of DPOS Implementation
 
-Delegated Proof of Stake (DPOS) is a process by which shareholders can exersize their influence over the generation of blocks by contributing to the selection of delegates.  Delegates have one role: produce blocks at the scheduled time and include as many valid transactions as possible.
+Delegated Proof of Stake (DPOS) is a process by which shareholders can exercise their influence over the generation of blocks by contributing to the selection of delegates.  Delegates have one role: produce blocks at the scheduled time and include as many valid transactions as possible.
 
-The following sections outline the algorithm used to ensure the most effective and reliable block generation possible. The network establishes a set of rules and and procedures that aim to keep power decentralized and rapidly handle any abuse.
+The following sections outline the algorithm used to ensure the most effective and reliable block generation possible. The network establishes a set of rules and procedures that aim to keep power decentralized and rapidly handle any abuse.
 
 ## Assumptions & Invariants
 
@@ -12,7 +12,7 @@ The following sections outline the algorithm used to ensure the most effective a
 
 3. At all times no delegate may have more than 2% of the vote.  Any transaction or block that would give a delegate more than 2% of the vote is to be rejected.
 
-4. Anyone with sufficient stake has a right to vote for themself and produce blocks at the scheduled time.  If someone abuses this role then others can deny them this right by voting against them.  In this way even large shareholders are kept in check if enough small shareholders stand against them.
+4. Anyone with sufficient stake has a right to vote for themselves and produce blocks at the scheduled time.  If someone abuses this role then others can deny them this right by voting against them.  In this way even large shareholders are kept in check if enough small shareholders stand against them.
 
 5. The goal of the following algorithm is to minimize extra load on the network in order to maximize transaction processing.  The network should operate normally with no extra transactions by the users.  To achieve this every transaction (bts::blockchain::transaction) includes an extra field bts::blockchain::transaction#vote that indicates which delegate all outputs for that transaction will vote for.
 
@@ -22,7 +22,7 @@ The following sections outline the algorithm used to ensure the most effective a
   * because this identifier is referenced by every transaction, it is ideal to use as few bytes as possible to represent it.  (see fc::signed_int)
   * votes can be for or against a particular delegate, the sign of the delegate identifier indicates whether the votes are positive or negative.
   * delegates are registered using the bts::blockchain::claim_name_output class
-    * When bts::blockchain::claim_name_output#delegate_id is 0 indicates that the name is not elegible to receive votes, if the name already has votes then those votes are no longer counted in the ranking of delegates as the delegate has resigned.
+    * When bts::blockchain::claim_name_output#delegate_id is 0 indicates that the name is not eligible to receive votes, if the name already has votes then those votes are no longer counted in the ranking of delegates as the delegate has resigned.
     *  bts::blockchain::claim_name_output#name  can be used to provide a globally unique human readable handle for any purpose.
     *  bts::blockchain::claim_name_output#data  can be used to provide additional data about the delegate, such as a website.
 2. When registering an identifier a signup fee equal to 100 times the average revenue per block must be paid.
@@ -68,7 +68,7 @@ When scoring a delegate a client attempts to gauge their performance based upon 
 1. total blocks produced - total blocks produced and signed by this delegate
 2. total blocks missed - if a delegate was scheduled to produce a block and the block was not produced and included in the chain,
 3. median late latency - delta time between when the block was received and when the block should have been produced.  This can be caused by many factors, some of which may not be the fault of the producer.
-4. median early latency - if a block arrives early, this measures how early it arrives.  This is an indication that either the clients clock is delayed, or the delegate is slow.  A delegate that is consistantly earlier than its peers is likely attempting to cheat this metric.   A delegate that is consitantly later (late latency) is likely slow.  By weighting early/late latency equally no client can gain an advantage over peers and all must strive to achieve the same statistics as all other delegates.
+4. median early latency - if a block arrives early, this measures how early it arrives.  This is an indication that either the clients clock is delayed, or the delegate is slow.  A delegate that is consistently earlier than its peers is likely attempting to cheat this metric.   A delegate that is constantly later (late latency) is likely slow.  By weighting early/late latency equally no client can gain an advantage over peers and all must strive to achieve the same statistics as all other delegates.
 5. percent of known transactions included in the block that were received prior to the blocks scheduled production time.
   * the ideal value here is 1
 6. percent of unknown transactions included in the block, an indication the delegate may be generating secret transactions.
@@ -77,7 +77,7 @@ When scoring a delegate a client attempts to gauge their performance based upon 
 8. percent of maximum fee paid to delegate.  The maximum is 10% of average per-block revenue of last 100 blocks.
   * the ideal value here is 0, but delegates do not work for free.  Cheaper delegates are ranked higher.
 
-To calculate a delegate score there is no absolute measures we can use, instead we can only compare delegates against each other.  To do this we will rank delegates by each field and then calculate the average of their ranking in each category, perhapse weighted by some constant.
+To calculate a delegate score there is no absolute measures we can use, instead we can only compare delegates against each other.  To do this we will rank delegates by each field and then calculate the average of their ranking in each category, perhaps weighted by some constant.
 
 
 ## Block Validation
@@ -104,7 +104,7 @@ Any wallet that contains a registered delegate ID ranked in the top 100 knows wh
 
 A single wallet may contain multiple delegate IDs.
 
-## Confict Resolution
+## Conflict Resolution
 
 Assume delegates A through F are expected to produce blocks at timeslots 0 through 6 you would end up with a chain that looks like:
 
@@ -146,7 +146,7 @@ This will produce two chains that are each the same length but skipped different
         W->Z->A---->C->D->E
 ```
 
-Once E chooses the longest chain is once again clearly defined.  If D or E fails to produce a block on time, then this decision making process will continue until one chain is longer than the other.   So long as no delegate signs two blocks on different chains or for the same timeslot this process should be guranteed to resolve in an unambigious manner.
+Once E chooses the longest chain is once again clearly defined.  If D or E fails to produce a block on time, then this decision making process will continue until one chain is longer than the other.   So long as no delegate signs two blocks on different chains or for the same timeslot this process should be guaranteed to resolve in an unambiguous manner.
 
 ## Collusion
 
@@ -157,7 +157,7 @@ It may be possible for delegates to collude to produce the following alternative
        A->B1->C1->D1->...
 ```
 
-In this event you can be sure that delegates B, C and D will be fired once their fraud is detected.  In the mean time delegates E through Z would resolve the dispute as soon as it got to their turn (assuming they were online).  If all nodes were 'off line' and had no way to determine whehter D or D1 came first then the ultimate dispute resolution is handled by TaPOS (Transactions as Proof of Stake) where the individuals making the transactions included by B-D recorded what they saw at the time.    TaPOS over such a short time horizon could be manipulated by a large shareholder (which a delegate is likely to be).
+In this event you can be sure that delegates B, C and D will be fired once their fraud is detected.  In the mean time delegates E through Z would resolve the dispute as soon as it got to their turn (assuming they were online).  If all nodes were 'off line' and had no way to determine whether D or D1 came first then the ultimate dispute resolution is handled by TaPOS (Transactions as Proof of Stake) where the individuals making the transactions included by B-D recorded what they saw at the time.    TaPOS over such a short time horizon could be manipulated by a large shareholder (which a delegate is likely to be).
 
 ## Conclusion
 
