@@ -1,12 +1,11 @@
 Welcome to the BitShares Toolkit wiki! **This wiki should contain only technical information pertaining to development and usage of the BitShares Toolkit. All other BitShares information belongs in the [BitShares Community Wiki](http://wiki.bitshares.org/index.php/Main_Page).**
 
 ### Development
-* [[Version Control]]
-* [Coding Conventions](https://github.com/BitShares/bitshares_toolkit/blob/master/CODING_STANDARDS.md)
 * [[Dev Tests]]
 * [[Regression Testing]]
 * [[Regression Testing - status]]
 * [[Manual Testing]]
+* [Coding Guidelines]
 
 ### User Guides
 
