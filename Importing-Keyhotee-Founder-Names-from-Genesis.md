@@ -1,1 +1,0 @@
-https://github.com/BitShares/bitshares_toolkit/issues/287#issuecomment-47720131

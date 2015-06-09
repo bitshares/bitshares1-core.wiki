@@ -1,1 +1,0 @@
-https://bitsharestalk.org/index.php?topic=5874.msg78758#msg78758
